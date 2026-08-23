@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyPher_DeaL</title>
+<meta name="description" content="CyPher_DeaL product catalogue.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; img-src 'self' data: blob: https://i.ibb.co; script-src 'self' 'unsafe-inline' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; connect-src 'self' https://firestore.googleapis.com https://securetoken.googleapis.com https://identitytoolkit.googleapis.com https://firebaseinstallations.googleapis.com; font-src 'self' data:; media-src 'none'; form-action 'self' https://wa.me;">
+<style>
+:root{--bg:#05060d;--panel:#101326;--purple:#8b35ff;--purple2:#b86cff;--text:#eef0f8;--muted:#9da4bd;--border:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%;scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text);
+background:radial-gradient(circle at 78% 5%,rgba(128,43,255,.18),transparent 28%),radial-gradient(circle at 12% 35%,rgba(82,38,168,.12),transparent 25%),var(--bg)}
+a{text-decoration:none;color:inherit}button,input,select{font:inherit}
+.container{width:min(1180px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(5,6,13,.86);backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.4px}
+.brand img{width:48px;height:48px;object-fit:contain;border-radius:50%;filter:drop-shadow(0 0 10px rgba(150,67,255,.45))}
+.brand span{color:var(--purple2)}
+.links{display:flex;align-items:center;gap:28px;color:#c8cce0;font-size:.94rem}
+.links button{border:0;background:none;color:inherit;cursor:pointer;padding:10px 2px;transition:.25s}
+.links button:hover,.links button.active{color:var(--purple2)}
+.menu{display:none;border:0;background:none;color:white;font-size:1.8rem;cursor:pointer}
+.page{display:none;animation:pageIn .25s ease}
+.page.active{display:block}
+@keyframes pageIn{from{opacity:.25;transform:translateY(5px)}to{opacity:1;transform:none}}
+
+.hero{padding:85px 0 65px;min-height:620px;display:grid;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}
+.eyebrow{display:inline-block;padding:8px 13px;border:1px solid rgba(139,53,255,.3);border-radius:999px;background:rgba(139,53,255,.08);color:#d8c3ff;font-size:.75rem;font-weight:800;letter-spacing:1.5px}
+h1{font-size:clamp(3.5rem,7vw,6.4rem);line-height:.95;letter-spacing:-4px;margin:22px 0}
+h1 span,.section-title span{color:var(--purple2)}
+.hero-copy{max-width:650px;color:var(--muted);font-size:1.05rem;line-height:1.75}
+.actions{display:flex;gap:13px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 20px;border-radius:13px;font-weight:800;border:1px solid var(--border);transition:.25s;cursor:pointer;background:transparent;color:var(--text)}
+.btn-primary{background:linear-gradient(135deg,var(--purple),var(--purple2));border:0;box-shadow:0 12px 35px rgba(139,53,255,.25)}
+.btn-secondary{background:rgba(255,255,255,.03)}
+.btn:hover{transform:translateY(-2px)}
+.logo-stage{display:grid;place-items:center}
+.logo-ring{width:min(470px,85vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,rgba(139,53,255,.14),transparent 58%),rgba(255,255,255,.018);border:1px solid rgba(167,109,255,.35);box-shadow:0 0 0 14px rgba(139,53,255,.025),0 0 80px rgba(139,53,255,.18),inset 0 0 60px rgba(139,53,255,.08)}
+.logo-ring img{width:88%;height:88%;object-fit:contain;filter:drop-shadow(0 0 25px rgba(137,49,255,.32))}
+.stats{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:rgba(255,255,255,.018)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:25px 18px;text-align:center;border-right:1px solid var(--border)}
+.stat:last-child{border-right:0}.stat strong{display:block;font-size:1.45rem;margin-bottom:4px}.stat span{color:var(--muted);font-size:.86rem}
+.section{padding:75px 0 90px;min-height:calc(100vh - 78px)}
+.section-title{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-1.5px;margin-bottom:12px}
+.section-subtitle{color:var(--muted);line-height:1.7;max-width:650px;margin-bottom:32px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feature{background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--border);border-radius:22px;padding:30px}
+.feature-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:rgba(139,53,255,.13);border:1px solid rgba(139,53,255,.28);margin-bottom:22px}
+.feature h3{margin-bottom:10px}.feature p{color:var(--muted);line-height:1.65;font-size:.94rem}
+
+.controls{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:25px}.search{flex:1;min-width:240px}
+.search input,.category-select{width:100%;background:#0c0e1c;color:var(--text);border:1px solid var(--border);border-radius:12px;padding:13px 14px;outline:none}
+.search input:focus,.category-select:focus{border-color:rgba(184,108,255,.6)}
+.category-wrap{width:210px}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+.product-card{overflow:hidden;background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--border);border-radius:18px;transition:.25s}
+.product-card:hover{transform:translateY(-4px);border-color:rgba(184,108,255,.4)}
+.product-image{aspect-ratio:1;background:#0a0c17;display:grid;place-items:center;overflow:hidden}
+.product-image img{width:100%;height:100%;object-fit:cover}.product-info{padding:17px}
+.product-info h3{font-size:1.05rem;margin-bottom:7px}.product-description{font-size:.84rem;line-height:1.55;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.9em}
+.product-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:15px}.price{font-weight:850}
+.category{font-size:.72rem;color:#d9c8ff;background:rgba(139,53,255,.11);border:1px solid rgba(139,53,255,.2);padding:5px 8px;border-radius:999px}
+.message{text-align:center;color:var(--muted);padding:45px 20px;border:1px dashed var(--border);border-radius:18px;grid-column:1/-1}
+
+.product-modal{display:none;position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.72);backdrop-filter:blur(7px);padding:20px;align-items:center;justify-content:center}
+.product-modal.open{display:flex}
+.product-modal-box{position:relative;width:min(520px,100%);max-height:90vh;overflow:auto;background:#101326;border:1px solid rgba(184,108,255,.3);border-radius:22px;box-shadow:0 25px 80px rgba(0,0,0,.5);padding:20px}
+.product-modal-close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:#171a2d;color:white;font-size:1.5rem;cursor:pointer;z-index:2}
+.product-modal-image{width:100%;aspect-ratio:1/1;background:#0a0c17;border-radius:15px;overflow:hidden;margin-bottom:18px}
+.product-modal-image img{width:100%;height:100%;object-fit:contain}
+.product-modal-box h2{font-size:1.5rem;margin-bottom:9px}
+.product-modal-description{color:var(--muted);line-height:1.65;margin-bottom:15px}
+.product-modal-price{font-size:1.25rem;font-weight:850;margin-bottom:18px}
+.product-modal-buy{width:100%;text-align:center}
+
+.contact-box{background:linear-gradient(145deg,rgba(139,53,255,.12),rgba(255,255,255,.02));border:1px solid rgba(139,53,255,.28);border-radius:28px;padding:45px;text-align:center}
+.contact-box h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:12px}.contact-box p{color:var(--muted);max-width:620px;margin:0 auto 25px;line-height:1.7}
+footer{padding:35px 0;border-top:1px solid var(--border);color:var(--muted);font-size:.88rem}.footer-row{display:flex;justify-content:space-between;gap:20px}
+@media(max-width:1000px){.product-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:850px){
+  .links{display:none;position:absolute;left:14px;right:14px;top:70px;flex-direction:column;align-items:stretch;gap:0;padding:10px;background:rgba(10,11,22,.98);border:1px solid rgba(139,53,255,.3);border-radius:18px}
+  .links.open{display:flex}.links button{text-align:left;padding:14px}.menu{display:block}
+  .hero{padding-top:50px;min-height:auto}.hero-grid{grid-template-columns:1fr;text-align:center}.hero-copy{margin:auto}.actions{justify-content:center}.logo-stage{order:-1}.logo-ring{width:min(360px,78vw)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--border)}
+  .features{grid-template-columns:1fr}
+}
+@media(max-width:650px){.product-grid{grid-template-columns:repeat(2,1fr)}.category-wrap{width:100%}.section{padding-top:55px}}
+@media(max-width:520px){
+  .container{width:min(100% - 28px,1180px)}.brand img{width:42px;height:42px}.brand-name{font-size:1.05rem}
+  h1{font-size:clamp(2.65rem,14vw,4rem);letter-spacing:-2px}.hero-copy{font-size:.98rem}.btn{width:100%;text-align:center}
+  .product-grid{grid-template-columns:1fr}.footer-row{flex-direction:column;text-align:center}
+}
+
+.splash-screen{position:fixed;inset:0;z-index:9999;background:#05060d;display:flex;align-items:center;justify-content:center;transition:opacity .45s ease,visibility .45s ease}
+.splash-screen.hide{opacity:0;visibility:hidden;pointer-events:none}
+.splash-inner{text-align:center;width:min(392px,82vw)}
+.splash-logo{width:175px;height:175px;object-fit:contain;border-radius:50%;filter:drop-shadow(0 0 25px rgba(139,53,255,.5));margin-bottom:28px}
+.loader-track{width:100%;height:5px;background:rgba(255,255,255,.1);border-radius:99px;overflow:hidden}
+.loader-bar{height:100%;width:0%;background:linear-gradient(90deg,var(--purple),var(--purple2));border-radius:99px}
+.loader-text{margin-top:12px;color:var(--muted);font-size:.78rem;letter-spacing:1.2px}
+
+
+@media(max-width:520px){
+  .splash-inner{width:min(360px,82vw)}
+  .splash-logo{width:165px;height:165px}
+}
+
+
+.product-modal-gallery{position:relative;width:100%;aspect-ratio:1/1;background:#0a0c17;border-radius:15px;overflow:hidden;margin-bottom:18px}
+.product-modal-gallery img{width:100%;height:100%;object-fit:contain}
+.gallery-arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:rgba(10,12,23,.78);color:white;font-size:1.7rem;display:none;align-items:center;justify-content:center;cursor:pointer;z-index:2}
+.gallery-arrow.show{display:flex}
+.gallery-arrow:hover{background:rgba(139,53,255,.8)}
+.gallery-prev{left:10px}.gallery-next{right:10px}
+.gallery-counter{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);padding:5px 9px;border-radius:999px;background:rgba(0,0,0,.62);color:white;font-size:.75rem;display:none}
+.gallery-counter.show{display:block}
+
+</style>
+</head>
+<body>
+
+<div class="splash-screen" id="splashScreen" aria-label="Loading CyPher_DeaL">
+  <div class="splash-inner">
+    <img class="splash-logo" src="https://i.ibb.co/08xS5gZ/LOGO-FINAL.png" alt="CyPher_DeaL">
+    <div class="loader-track"><div class="loader-bar" id="loaderBar"></div></div>
+    <div class="loader-text" id="loaderText">Loading... 0%</div>
+  </div>
+</div>
+
+
+<header>
+<div class="container nav">
+  <button class="brand" id="brandHome" aria-label="Go to Home" style="border:0;background:none;color:inherit;cursor:pointer">
+    <img src="https://i.ibb.co/08xS5gZ/LOGO-FINAL.png" alt="CyPher_DeaL logo">
+    <span>CyPher_<span>DeaL</span></span>
+  </button>
+  <nav class="links" id="navLinks" aria-label="Main navigation">
+    <button class="nav-btn active" data-page="home">Home</button>
+    <button class="nav-btn" data-page="catalogue">Catalogue</button>
+    <button class="nav-btn" data-page="why">Why Us</button>
+    <button class="nav-btn" data-page="contact">Contact</button>
+  </nav>
+  <button class="menu" id="menuButton" aria-label="Open navigation">☰</button>
+</div>
+</header>
+
+<main>
+<section class="page active" id="page-home">
+  <div class="hero"><div class="container hero-grid">
+    <div>
+      <div class="eyebrow">200+ PRODUCTS INCLUDED</div>
+      <h1>Discover your next <span>great deal.</span></h1>
+      <p class="hero-copy">Welcome to CyPher_DeaL — your digital product catalogue for premium, secure and affordable products. Browse our collection, discover what you need, and explore every product in detail.</p>
+      <div class="actions">
+        <button class="btn btn-primary go-catalogue">Browse Catalogue →</button>
+        <button class="btn btn-secondary go-contact">Contact Us</button>
+      </div>
+    </div>
+    <div class="logo-stage"><div class="logo-ring"><img src="https://i.ibb.co/08xS5gZ/LOGO-FINAL.png" alt="CyPher_DeaL logo"></div></div>
+  </div></div>
+  <div class="stats"><div class="container stats-grid">
+    <div class="stat"><strong>200+</strong><span>Products</span></div>
+    <div class="stat"><strong>Best</strong><span>Deals</span></div>
+    <div class="stat"><strong>Secure</strong><span>Shopping</span></div>
+  </div></div>
+</section>
+
+<section class="page" id="page-catalogue">
+<div class="section"><div class="container">
+  <h1 class="section-title">Our <span>Catalogue</span></h1>
+  <p class="section-subtitle">Browse our products, read descriptions and discover the latest deals.</p>
+  <div class="controls">
+    <div class="search"><input id="search" type="search" placeholder="Search products..."></div>
+    <div class="category-wrap"><select id="category" class="category-select"><option value="">All categories</option></select></div>
+  </div>
+  <div id="productGrid" class="product-grid"><div class="message">Loading products...</div></div>
+</div></div>
+</section>
+
+<section class="page" id="page-why">
+<div class="section"><div class="container">
+  <h1 class="section-title">Why choose <span>CyPher_DeaL?</span></h1>
+  <p class="section-subtitle">One place to discover products, compare options and find the deal that fits you.</p>
+  <div class="features">
+    <article class="feature"><div class="feature-icon">📦</div><h3>Wide Selection</h3><p>Explore a growing catalogue across multiple product categories.</p></article>
+    <article class="feature"><div class="feature-icon">⚡</div><h3>Great Deals</h3><p>Discover affordable options and value-focused offers.</p></article>
+    <article class="feature"><div class="feature-icon">🛡️</div><h3>Trusted Experience</h3><p>A clean, simple catalogue designed to make browsing easy.</p></article>
+  </div>
+</div></div>
+</section>
+
+<section class="page" id="page-contact">
+<div class="section"><div class="container">
+  <div class="contact-box">
+    <h2>Ready to find your deal?</h2>
+    <p>Browse the catalogue and contact CyPher_DeaL for product information, prices and availability.</p>
+    <a class="btn btn-primary" href="https://wa.me/918132853714?text=I%20thil%20zawrh%20hi%20hriat%20chhian%20duh%20ka%20nei%20a..." target="_blank" rel="noopener">Contact Us</a>
+  </div>
+</div></div>
+</section>
+</main>
+
+
+<div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
+  <div class="product-modal-box">
+    <button class="product-modal-close" id="modalClose" type="button" aria-label="Close">×</button>
+    <div class="product-modal-gallery">
+      <button class="gallery-arrow gallery-prev" id="galleryPrev" type="button" aria-label="Previous image">‹</button>
+      <img id="modalImage" src="" alt="">
+      <button class="gallery-arrow gallery-next" id="galleryNext" type="button" aria-label="Next image">›</button>
+      <div class="gallery-counter" id="galleryCounter"></div>
+    </div>
+    <h2 id="modalProductName"></h2>
+    <p class="product-modal-description" id="modalDescription"></p>
+    <div class="product-modal-price" id="modalPrice"></div>
+    <a class="btn btn-primary product-modal-buy" id="modalBuy" href="#" target="_blank" rel="noopener">Buy Now on WhatsApp</a>
+  </div>
+</div>
+
+<footer><div class="container footer-row"><div>© 2026 CyPher_DeaL. All rights reserved.</div><div>Premium • Secure • Affordable</div></div></footer>
+
+<script type="module">
+
+const splashScreen=document.getElementById("splashScreen");
+const loaderBar=document.getElementById("loaderBar");
+const loaderText=document.getElementById("loaderText");
+const splashStart=performance.now();
+const splashDuration=3000;
+
+function updateSplash(now){
+  const progress=Math.min((now-splashStart)/splashDuration,1);
+  const percent=Math.round(progress*100);
+  loaderBar.style.width=percent+"%";
+  loaderText.textContent="Loading... "+percent+"%";
+  if(progress<1){
+    requestAnimationFrame(updateSplash);
+  }else{
+    setTimeout(()=>splashScreen.classList.add("hide"),120);
+  }
+}
+requestAnimationFrame(updateSplash);
+
+import {initializeApp} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
+import {getFirestore,collection,getDocs,query,orderBy} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
+const firebaseConfig={apiKey:"AIzaSyCJVBc-jVj4pyTmSkmZeKOTcTs0aSDMnp4",authDomain:"cypher-deal.firebaseapp.com",projectId:"cypher-deal",storageBucket:"cypher-deal.firebasestorage.app",messagingSenderId:"908452239424",appId:"1:908452239424:web:aca7234afa71c90f3aa7a5"};
+const db=getFirestore(initializeApp(firebaseConfig));
+let products=[];
+
+const pages={home:document.getElementById("page-home"),catalogue:document.getElementById("page-catalogue"),why:document.getElementById("page-why"),contact:document.getElementById("page-contact")};
+const navButtons=[...document.querySelectorAll(".nav-btn")];
+
+function showPage(name){
+  Object.entries(pages).forEach(([key,el])=>el.classList.toggle("active",key===name));
+  navButtons.forEach(b=>b.classList.toggle("active",b.dataset.page===name));
+  document.getElementById("navLinks").classList.remove("open");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+navButtons.forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+document.getElementById("brandHome").addEventListener("click",()=>showPage("home"));
+document.getElementById("menuButton").addEventListener("click",()=>document.getElementById("navLinks").classList.toggle("open"));
+document.querySelector(".go-catalogue").addEventListener("click",()=>showPage("catalogue"));
+document.querySelector(".go-contact").addEventListener("click",()=>showPage("contact"));
+
+function safe(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]));}
+const grid=document.getElementById("productGrid"),search=document.getElementById("search"),category=document.getElementById("category");
+
+
+const whatsappNumber="918132853714";
+const productModal=document.getElementById("productModal");
+const modalClose=document.getElementById("modalClose");
+const modalImage=document.getElementById("modalImage");
+const modalProductName=document.getElementById("modalProductName");
+const modalDescription=document.getElementById("modalDescription");
+const modalPrice=document.getElementById("modalPrice");
+const modalBuy=document.getElementById("modalBuy");
+const galleryPrev=document.getElementById("galleryPrev");
+const galleryNext=document.getElementById("galleryNext");
+const galleryCounter=document.getElementById("galleryCounter");
+let currentGalleryImages=[];
+let currentGalleryIndex=0;
+
+function normalizeProductImages(product){
+  let images=[];
+
+  const raw=product.imageUrls;
+
+  if(Array.isArray(raw)){
+    images=raw;
+  }else if(raw && typeof raw==="object"){
+    images=Object.keys(raw).sort((a,b)=>{
+      const na=Number(a), nb=Number(b);
+      return Number.isFinite(na)&&Number.isFinite(nb) ? na-nb : a.localeCompare(b);
+    }).map(k=>raw[k]);
+  }else if(typeof raw==="string" && raw.trim()){
+    const text=raw.trim();
+    try{
+      const parsed=JSON.parse(text);
+      if(Array.isArray(parsed)) images=parsed;
+      else if(parsed && typeof parsed==="object") images=Object.values(parsed);
+      else images=text.split(/\s*,\s*|\n+/);
+    }catch(e){
+      images=text.split(/\s*,\s*|\n+/);
+    }
+  }
+
+  // Always include legacy imageUrl if it is not already present.
+  if(product.imageUrl){
+    images.unshift(product.imageUrl);
+  }
+
+  return [...new Set(images.map(v=>String(v||"").trim()).filter(Boolean))];
+}
+
+
+function openProductModal(product){
+  currentGalleryImages=normalizeProductImages(product);
+  currentGalleryIndex=0;
+  updateGallery();
+
+  modalProductName.textContent=product.name||"";
+  modalDescription.textContent=product.description||"";
+  modalPrice.textContent=product.price ? "Rs. "+product.price : "";
+
+  const message =
+    "Hei hi ka duh deuh a engtia bawhzui chi nge ...\n\n"+
+    "Product: "+(product.name||"")+"\n"+
+    "Price: "+(product.price ? "Rs. "+product.price : "")+"\n"+
+    "Pictures: "+currentGalleryImages.join("\n");
+
+  modalBuy.href="https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(message);
+  productModal.classList.add("open");
+  document.body.style.overflow="hidden";
+}
+
+function updateGallery(){
+  const total=currentGalleryImages.length;
+
+  if(!total){
+    modalImage.removeAttribute("src");
+    galleryPrev.classList.remove("show");
+    galleryNext.classList.remove("show");
+    galleryCounter.classList.remove("show");
+    return;
+  }
+
+  if(currentGalleryIndex<0) currentGalleryIndex=total-1;
+  if(currentGalleryIndex>=total) currentGalleryIndex=0;
+
+  // Force the browser image element to use the selected URL.
+  const selectedUrl=currentGalleryImages[currentGalleryIndex];
+  modalImage.src="";
+  requestAnimationFrame(()=>{
+    modalImage.src=selectedUrl;
+  });
+  modalImage.alt=modalProductName.textContent||"Product";
+
+  const multiple=total>1;
+  galleryPrev.classList.toggle("show",multiple);
+  galleryNext.classList.toggle("show",multiple);
+  galleryCounter.classList.toggle("show",multiple);
+
+  if(multiple){
+    galleryCounter.textContent=`${currentGalleryIndex+1} / ${total}`;
+  }
+}
+
+galleryPrev.addEventListener("click",e=>{
+  e.stopPropagation();
+  if(currentGalleryImages.length>1){
+    currentGalleryIndex=(currentGalleryIndex-1+currentGalleryImages.length)%currentGalleryImages.length;
+    updateGallery();
+  }
+});
+
+
+let galleryTouchStartX=0;
+modalImage.addEventListener("touchstart",e=>{
+  galleryTouchStartX=e.changedTouches[0].screenX;
+},{passive:true});
+modalImage.addEventListener("touchend",e=>{
+  if(currentGalleryImages.length<2)return;
+  const dx=e.changedTouches[0].screenX-galleryTouchStartX;
+  if(Math.abs(dx)<40)return;
+  currentGalleryIndex=dx<0
+    ? (currentGalleryIndex+1)%currentGalleryImages.length
+    : (currentGalleryIndex-1+currentGalleryImages.length)%currentGalleryImages.length;
+  updateGallery();
+},{passive:true});
+
+galleryNext.addEventListener("click",e=>{
+  e.stopPropagation();
+  if(currentGalleryImages.length>1){
+    currentGalleryIndex=(currentGalleryIndex+1)%currentGalleryImages.length;
+    updateGallery();
+  }
+});
+
+
+function closeProductModal(){
+  productModal.classList.remove("open");
+  document.body.style.overflow="";
+}
+
+modalClose.addEventListener("click",closeProductModal);
+productModal.addEventListener("click",e=>{
+  if(e.target===productModal) closeProductModal();
+});
+document.addEventListener("keydown",e=>{
+  if(!productModal.classList.contains("open")) return;
+  if(e.key==="Escape") closeProductModal();
+  if(e.key==="ArrowLeft" && currentGalleryImages.length>1){
+    currentGalleryIndex=(currentGalleryIndex-1+currentGalleryImages.length)%currentGalleryImages.length;
+    updateGallery();
+  }
+  if(e.key==="ArrowRight" && currentGalleryImages.length>1){
+    currentGalleryIndex=(currentGalleryIndex+1)%currentGalleryImages.length;
+    updateGallery();
+  }
+});
+
+async function loadProducts(){
+  try{
+    const snap=await getDocs(query(collection(db,"products"),orderBy("createdAt","desc")));
+    products=snap.docs.map(d=>({id:d.id,...d.data()})).filter(p=>p.active!==false);
+    const cats=[...new Set(products.map(p=>p.category).filter(Boolean))].sort();
+    category.innerHTML='<option value="">All categories</option>'+cats.map(c=>`<option value="${safe(c)}">${safe(c)}</option>`).join("");
+    renderProducts();
+  }catch(e){console.error(e);grid.innerHTML='<div class="message">Unable to load products right now.</div>'}
+}
+function renderProducts(){
+  const term=search.value.trim().toLowerCase(),cat=category.value;
+  const list=products.filter(p=>(!term||`${p.name||""} ${p.description||""} ${p.category||""}`.toLowerCase().includes(term))&&(!cat||p.category===cat));
+  if(!list.length){grid.innerHTML='<div class="message">No products found.</div>';return}
+  grid.innerHTML=list.map((p,i)=>`<article class="product-card" data-product-index="${i}" tabindex="0" role="button" aria-label="View ${safe(p.name||"product")}"><div class="product-image"><img src="${safe(p.imageUrl||"")}" alt="${safe(p.name||"Product")}"></div><div class="product-info"><h3>${safe(p.name||"Untitled product")}</h3><p class="product-description">${safe(p.description||"")}</p><div class="product-meta"><span class="price">${p.price ? "Rs. " + safe(p.price) : ""}</span>${p.category?`<span class="category">${safe(p.category)}</span>`:""}</div></div></article>`).join("");
+
+  grid.querySelectorAll(".product-card").forEach((card,i)=>{
+    card.addEventListener("click",()=>openProductModal(list[i]));
+    card.addEventListener("keydown",e=>{
+      if(e.key==="Enter" || e.key===" ") {
+        e.preventDefault();
+        openProductModal(list[i]);
+      }
+    });
+  });
+}
+search.addEventListener("input",renderProducts);category.addEventListener("change",renderProducts);loadProducts();
+</script>
+</body>
+</html>
