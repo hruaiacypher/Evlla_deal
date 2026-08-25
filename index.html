@@ -257,14 +257,15 @@ let products=[];
 const pages={home:document.getElementById("page-home"),catalogue:document.getElementById("page-catalogue"),why:document.getElementById("page-why"),contact:document.getElementById("page-contact")};
 const navButtons=[...document.querySelectorAll(".nav-btn")];
 
-function showPage(name,addHistory=true){
+function showPage(name){
   Object.entries(pages).forEach(([key,el])=>el.classList.toggle("active",key===name));
   navButtons.forEach(b=>b.classList.toggle("active",b.dataset.page===name));
   document.getElementById("navLinks").classList.remove("open");
   window.scrollTo({top:0,behavior:"smooth"});
 
-  if(addHistory && cypherHistoryReady && getCypherPage()!==name){
-    history.pushState({cypherCatalogue:true,page:name}, "", location.href);
+  if(cypherHistoryReady){
+    const pageName=arguments[0] || "home";
+    history.pushState({cypherCatalogue:true,page:pageName}, "", location.href);
   }
 }
 navButtons.forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
@@ -442,8 +443,8 @@ productModal.addEventListener("click",e=>{
 let cypherHistoryReady=false;
 
 function getCypherPage(){
-  const cataloguePage=document.getElementById("page-catalogue");
-  const contactPage=document.getElementById("page-contact");
+  const cataloguePage=document.getElementById("cataloguePage");
+  const contactPage=document.getElementById("contactPage");
   if(cataloguePage && cataloguePage.classList.contains("active")) return "catalogue";
   if(contactPage && contactPage.classList.contains("active")) return "contact";
   return "home";
@@ -464,9 +465,10 @@ function setupBrowserBackHandling(){
 
     const current=getCypherPage();
 
-    if(current!=="home"){
-      // Any inner page returns to Home on the Back gesture.
-      showPage("home",false);
+    if(current==="catalogue" || current==="contact"){
+      // Stay inside the site and return to Home.
+      showPage("home");
+      history.pushState({cypherCatalogue:true,page:"home"}, "", location.href);
       return;
     }
 
@@ -502,6 +504,7 @@ function renderProducts(){
   const term=search.value.trim().toLowerCase(),cat=category.value;
   const list=products.filter(p=>(!term||`${p.name||""} ${p.description||""} ${p.category||""}`.toLowerCase().includes(term))&&(!cat||p.category===cat));
   if(!list.length){grid.innerHTML='<div class="message">No products found.</div>';return}
+  window.__visibleProducts=list;
   grid.innerHTML=list.map((p,i)=>`<article class="product-card" data-product-index="${i}" tabindex="0" role="button" aria-label="View ${safe(p.name||"product")}"><div class="product-image"><img src="${safe(p.imageUrl||"")}" alt="${safe(p.name||"Product")}"></div><div class="product-info"><h3>${safe(p.name||"Untitled product")}</h3><p class="product-description">${safe(p.description||"")}</p><div class="product-meta"><span class="price">${p.price ? "Rs. " + safe(p.price) : ""}</span>${p.category?`<span class="category">${safe(p.category)}</span>`:""}</div></div></article>`).join("");
 
   grid.querySelectorAll(".product-card").forEach((card,i)=>{
@@ -519,14 +522,14 @@ function renderProducts(){
     const observer=new IntersectionObserver(entries=>{
       entries.forEach(entry=>{
         if(!entry.isIntersecting)return;
-        const product=list[Number(entry.target.dataset.productIndex)];
+        const product=window.__visibleProducts?.[Number(entry.target.dataset.productIndex)];
         if(product) preloadProductImages(product);
         observer.unobserve(entry.target);
       });
     },{rootMargin:"400px"});
     grid.querySelectorAll(".product-card").forEach(card=>observer.observe(card));
   }else{
-    list.slice(0,8).forEach(preloadProductImages);
+    window.__visibleProducts.slice(0,8).forEach(preloadProductImages);
   }
 }
 setupBrowserBackHandling();
