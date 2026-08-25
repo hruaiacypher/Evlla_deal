@@ -257,11 +257,15 @@ let products=[];
 const pages={home:document.getElementById("page-home"),catalogue:document.getElementById("page-catalogue"),why:document.getElementById("page-why"),contact:document.getElementById("page-contact")};
 const navButtons=[...document.querySelectorAll(".nav-btn")];
 
-function showPage(name){
+function showPage(name,addHistory=true){
   Object.entries(pages).forEach(([key,el])=>el.classList.toggle("active",key===name));
   navButtons.forEach(b=>b.classList.toggle("active",b.dataset.page===name));
   document.getElementById("navLinks").classList.remove("open");
   window.scrollTo({top:0,behavior:"smooth"});
+
+  if(addHistory && cypherHistoryReady && getCypherPage()!==name){
+    history.pushState({cypherCatalogue:true,page:name}, "", location.href);
+  }
 }
 navButtons.forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
 document.getElementById("brandHome").addEventListener("click",()=>showPage("home"));
@@ -432,27 +436,45 @@ productModal.addEventListener("click",e=>{
 });
 
 // Mobile/browser Back-button handling.
-// Keep one history entry for this page so a back gesture does not immediately
-// leave the catalogue. If a product popup is open, Back closes it first.
+// Back from Catalogue/Contact -> Home.
+// Back from Home -> leave the website normally.
+// Back while a product popup is open -> close the popup.
 let cypherHistoryReady=false;
+
+function getCypherPage(){
+  const cataloguePage=document.getElementById("page-catalogue");
+  const contactPage=document.getElementById("page-contact");
+  if(cataloguePage && cataloguePage.classList.contains("active")) return "catalogue";
+  if(contactPage && contactPage.classList.contains("active")) return "contact";
+  return "home";
+}
 
 function setupBrowserBackHandling(){
   if(cypherHistoryReady)return;
   cypherHistoryReady=true;
 
-  history.pushState({cypherCatalogue:true}, "", location.href);
+  history.replaceState({cypherCatalogue:true,page:"home"}, "", location.href);
 
   window.addEventListener("popstate",()=>{
     if(productModal.classList.contains("open")){
       closeProductModal();
-      history.pushState({cypherCatalogue:true}, "", location.href);
+      history.pushState({cypherCatalogue:true,page:getCypherPage()}, "", location.href);
       return;
     }
 
-    // Stay on the catalogue for this back gesture.
-    history.pushState({cypherCatalogue:true}, "", location.href);
+    const current=getCypherPage();
+
+    if(current!=="home"){
+      // Any inner page returns to Home on the Back gesture.
+      showPage("home",false);
+      return;
+    }
+
+    // Already on Home: don't add another history entry.
+    // The next Back action can leave the website normally.
   });
 }
+
 
 document.addEventListener("keydown",e=>{
   if(!productModal.classList.contains("open")) return;
@@ -480,7 +502,6 @@ function renderProducts(){
   const term=search.value.trim().toLowerCase(),cat=category.value;
   const list=products.filter(p=>(!term||`${p.name||""} ${p.description||""} ${p.category||""}`.toLowerCase().includes(term))&&(!cat||p.category===cat));
   if(!list.length){grid.innerHTML='<div class="message">No products found.</div>';return}
-  window.__visibleProducts=list;
   grid.innerHTML=list.map((p,i)=>`<article class="product-card" data-product-index="${i}" tabindex="0" role="button" aria-label="View ${safe(p.name||"product")}"><div class="product-image"><img src="${safe(p.imageUrl||"")}" alt="${safe(p.name||"Product")}"></div><div class="product-info"><h3>${safe(p.name||"Untitled product")}</h3><p class="product-description">${safe(p.description||"")}</p><div class="product-meta"><span class="price">${p.price ? "Rs. " + safe(p.price) : ""}</span>${p.category?`<span class="category">${safe(p.category)}</span>`:""}</div></div></article>`).join("");
 
   grid.querySelectorAll(".product-card").forEach((card,i)=>{
@@ -498,14 +519,14 @@ function renderProducts(){
     const observer=new IntersectionObserver(entries=>{
       entries.forEach(entry=>{
         if(!entry.isIntersecting)return;
-        const product=window.__visibleProducts?.[Number(entry.target.dataset.productIndex)];
+        const product=list[Number(entry.target.dataset.productIndex)];
         if(product) preloadProductImages(product);
         observer.unobserve(entry.target);
       });
     },{rootMargin:"400px"});
     grid.querySelectorAll(".product-card").forEach(card=>observer.observe(card));
   }else{
-    window.__visibleProducts.slice(0,8).forEach(preloadProductImages);
+    list.slice(0,8).forEach(preloadProductImages);
   }
 }
 setupBrowserBackHandling();
