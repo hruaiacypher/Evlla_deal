@@ -287,6 +287,23 @@ const galleryCounter=document.getElementById("galleryCounter");
 let currentGalleryImages=[];
 let currentGalleryIndex=0;
 
+// Cache ImgBB images in the browser so gallery navigation is instant
+// after the product is opened or comes near the customer's viewport.
+const imagePreloadCache=new Map();
+
+function preloadImage(url){
+  if(!url) return;
+  if(imagePreloadCache.has(url)) return;
+  const img=new Image();
+  img.decoding="async";
+  img.src=url;
+  imagePreloadCache.set(url,img);
+}
+
+function preloadProductImages(product){
+  normalizeProductImages(product).forEach(preloadImage);
+}
+
 function normalizeProductImages(product){
   let images=[];
 
@@ -323,7 +340,10 @@ function normalizeProductImages(product){
 function openProductModal(product){
   currentGalleryImages=normalizeProductImages(product);
   currentGalleryIndex=0;
+
+  // Display image 1 immediately and start all remaining downloads in parallel.
   updateGallery();
+  preloadProductImages(product);
 
   modalProductName.textContent=product.name||"";
   modalDescription.textContent=product.description||"";
@@ -340,9 +360,9 @@ function openProductModal(product){
   document.body.style.overflow="hidden";
 }
 
+
 function updateGallery(){
   const total=currentGalleryImages.length;
-
   if(!total){
     modalImage.removeAttribute("src");
     galleryPrev.classList.remove("show");
@@ -351,15 +371,8 @@ function updateGallery(){
     return;
   }
 
-  if(currentGalleryIndex<0) currentGalleryIndex=total-1;
-  if(currentGalleryIndex>=total) currentGalleryIndex=0;
-
-  // Force the browser image element to use the selected URL.
-  const selectedUrl=currentGalleryImages[currentGalleryIndex];
-  modalImage.src="";
-  requestAnimationFrame(()=>{
-    modalImage.src=selectedUrl;
-  });
+  currentGalleryIndex=(currentGalleryIndex+total)%total;
+  modalImage.src=currentGalleryImages[currentGalleryIndex];
   modalImage.alt=modalProductName.textContent||"Product";
 
   const multiple=total>1;
@@ -369,8 +382,12 @@ function updateGallery(){
 
   if(multiple){
     galleryCounter.textContent=`${currentGalleryIndex+1} / ${total}`;
+    // Keep the adjacent images hot in cache for instant left/right navigation.
+    preloadImage(currentGalleryImages[(currentGalleryIndex+1)%total]);
+    preloadImage(currentGalleryImages[(currentGalleryIndex-1+total)%total]);
   }
 }
+
 
 galleryPrev.addEventListener("click",e=>{
   e.stopPropagation();
@@ -439,6 +456,7 @@ function renderProducts(){
   const term=search.value.trim().toLowerCase(),cat=category.value;
   const list=products.filter(p=>(!term||`${p.name||""} ${p.description||""} ${p.category||""}`.toLowerCase().includes(term))&&(!cat||p.category===cat));
   if(!list.length){grid.innerHTML='<div class="message">No products found.</div>';return}
+  window.__visibleProducts=list;
   grid.innerHTML=list.map((p,i)=>`<article class="product-card" data-product-index="${i}" tabindex="0" role="button" aria-label="View ${safe(p.name||"product")}"><div class="product-image"><img src="${safe(p.imageUrl||"")}" alt="${safe(p.name||"Product")}"></div><div class="product-info"><h3>${safe(p.name||"Untitled product")}</h3><p class="product-description">${safe(p.description||"")}</p><div class="product-meta"><span class="price">${p.price ? "Rs. " + safe(p.price) : ""}</span>${p.category?`<span class="category">${safe(p.category)}</span>`:""}</div></div></article>`).join("");
 
   grid.querySelectorAll(".product-card").forEach((card,i)=>{
@@ -450,6 +468,21 @@ function renderProducts(){
       }
     });
   });
+
+  // Preload only products near the viewport, rather than downloading 200+ products at once.
+  if("IntersectionObserver" in window){
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{
+        if(!entry.isIntersecting)return;
+        const product=window.__visibleProducts?.[Number(entry.target.dataset.productIndex)];
+        if(product) preloadProductImages(product);
+        observer.unobserve(entry.target);
+      });
+    },{rootMargin:"400px"});
+    grid.querySelectorAll(".product-card").forEach(card=>observer.observe(card));
+  }else{
+    window.__visibleProducts.slice(0,8).forEach(preloadProductImages);
+  }
 }
 search.addEventListener("input",renderProducts);category.addEventListener("change",renderProducts);loadProducts();
 </script>
