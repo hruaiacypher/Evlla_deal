@@ -430,6 +430,30 @@ modalClose.addEventListener("click",closeProductModal);
 productModal.addEventListener("click",e=>{
   if(e.target===productModal) closeProductModal();
 });
+
+// Mobile/browser Back-button handling.
+// Keep one history entry for this page so a back gesture does not immediately
+// leave the catalogue. If a product popup is open, Back closes it first.
+let cypherHistoryReady=false;
+
+function setupBrowserBackHandling(){
+  if(cypherHistoryReady)return;
+  cypherHistoryReady=true;
+
+  history.pushState({cypherCatalogue:true}, "", location.href);
+
+  window.addEventListener("popstate",()=>{
+    if(productModal.classList.contains("open")){
+      closeProductModal();
+      history.pushState({cypherCatalogue:true}, "", location.href);
+      return;
+    }
+
+    // Stay on the catalogue for this back gesture.
+    history.pushState({cypherCatalogue:true}, "", location.href);
+  });
+}
+
 document.addEventListener("keydown",e=>{
   if(!productModal.classList.contains("open")) return;
   if(e.key==="Escape") closeProductModal();
@@ -484,6 +508,7 @@ function renderProducts(){
     window.__visibleProducts.slice(0,8).forEach(preloadProductImages);
   }
 }
+setupBrowserBackHandling();
 search.addEventListener("input",renderProducts);category.addEventListener("change",renderProducts);loadProducts();
 </script>
 </body>
