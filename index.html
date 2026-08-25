@@ -257,15 +257,20 @@ let products=[];
 const pages={home:document.getElementById("page-home"),catalogue:document.getElementById("page-catalogue"),why:document.getElementById("page-why"),contact:document.getElementById("page-contact")};
 const navButtons=[...document.querySelectorAll(".nav-btn")];
 
-function showPage(name){
-  Object.entries(pages).forEach(([key,el])=>el.classList.toggle("active",key===name));
-  navButtons.forEach(b=>b.classList.toggle("active",b.dataset.page===name));
+function showPage(name, fromHistory=false){
+  const pageName=pages[name] ? name : "home";
+  const previousPage=cypherCurrentPage;
+
+  Object.entries(pages).forEach(([key,el])=>el.classList.toggle("active",key===pageName));
+  navButtons.forEach(b=>b.classList.toggle("active",b.dataset.page===pageName));
   document.getElementById("navLinks").classList.remove("open");
   window.scrollTo({top:0,behavior:"smooth"});
+  cypherCurrentPage=pageName;
 
-  if(cypherHistoryReady){
-    const pageName=arguments[0] || "home";
-    history.pushState({cypherCatalogue:true,page:pageName}, "", location.href);
+  // Only user navigation creates a new history entry. Browser Back/Forward
+  // simply restores the existing entry instead of pushing another one.
+  if(cypherHistoryReady && !fromHistory && previousPage!==pageName){
+    history.pushState({cypherCatalogue:true,page:pageName,modal:false}, "", location.href);
   }
 }
 navButtons.forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
@@ -363,6 +368,13 @@ function openProductModal(product){
   modalBuy.href="https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(message);
   productModal.classList.add("open");
   document.body.style.overflow="hidden";
+
+  // Give the modal its own history entry so Browser Back closes the modal
+  // first, without changing the catalogue page or leaving the website.
+  if(cypherHistoryReady && !cypherModalHistory){
+    history.pushState({cypherCatalogue:true,page:cypherCurrentPage,modal:true}, "", location.href);
+    cypherModalHistory=true;
+  }
 }
 
 
@@ -426,54 +438,64 @@ galleryNext.addEventListener("click",e=>{
 });
 
 
-function closeProductModal(){
+function closeProductModal(fromHistory=false){
+  if(!productModal.classList.contains("open")) return;
+
+  // When the user clicks X or the backdrop, remove the modal's history entry
+  // as well. When Browser Back caused the close, do not call history.back() again.
+  if(cypherHistoryReady && cypherModalHistory && !fromHistory){
+    cypherModalHistory=false;
+    history.back();
+    return;
+  }
+
   productModal.classList.remove("open");
   document.body.style.overflow="";
+  cypherModalHistory=false;
 }
 
-modalClose.addEventListener("click",closeProductModal);
+modalClose.addEventListener("click",()=>closeProductModal());
 productModal.addEventListener("click",e=>{
   if(e.target===productModal) closeProductModal();
 });
 
-// Mobile/browser Back-button handling.
-// Back from Catalogue/Contact -> Home.
-// Back from Home -> leave the website normally.
-// Back while a product popup is open -> close the popup.
+// Robust browser Back/Forward handling.
+// Each in-site page gets exactly one history entry. Browser Back restores
+// the previous page; it never pushes a new entry while handling popstate.
+// The Home entry remains the boundary, so Back from Home can leave the site.
 let cypherHistoryReady=false;
-
-function getCypherPage(){
-  const cataloguePage=document.getElementById("cataloguePage");
-  const contactPage=document.getElementById("contactPage");
-  if(cataloguePage && cataloguePage.classList.contains("active")) return "catalogue";
-  if(contactPage && contactPage.classList.contains("active")) return "contact";
-  return "home";
-}
+let cypherCurrentPage="home";
+let cypherModalHistory=false;
 
 function setupBrowserBackHandling(){
   if(cypherHistoryReady)return;
+
+  // Establish a single, known starting point without adding a new entry.
+  cypherCurrentPage=Object.keys(pages).find(key=>pages[key]?.classList.contains("active")) || "home";
+  history.replaceState({cypherCatalogue:true,page:cypherCurrentPage,modal:false}, "", location.href);
   cypherHistoryReady=true;
 
-  history.replaceState({cypherCatalogue:true,page:"home"}, "", location.href);
+  window.addEventListener("popstate",event=>{
+    const state=event.state;
 
-  window.addEventListener("popstate",()=>{
-    if(productModal.classList.contains("open")){
-      closeProductModal();
-      history.pushState({cypherCatalogue:true,page:getCypherPage()}, "", location.href);
+    // A modal has its own history entry. Back therefore closes only the modal
+    // and leaves the customer on the same catalogue page.
+    if(state && state.cypherCatalogue && state.modal){
+      // This state is only reached through Forward; keep the modal closed here.
+      if(productModal.classList.contains("open")) closeProductModal(true);
+      cypherModalHistory=true;
       return;
     }
 
-    const current=getCypherPage();
-
-    if(current==="catalogue" || current==="contact"){
-      // Stay inside the site and return to Home.
-      showPage("home");
-      history.pushState({cypherCatalogue:true,page:"home"}, "", location.href);
-      return;
+    // Restore the page represented by the history entry. If the browser is
+    // returning to an external/non-site entry, let the browser leave normally.
+    if(state && state.cypherCatalogue && pages[state.page]){
+      if(productModal.classList.contains("open")) closeProductModal(true);
+      cypherModalHistory=false;
+      showPage(state.page,true);
+    }else if(productModal.classList.contains("open")){
+      closeProductModal(true);
     }
-
-    // Already on Home: don't add another history entry.
-    // The next Back action can leave the website normally.
   });
 }
 
