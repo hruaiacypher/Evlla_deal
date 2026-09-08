@@ -8,6 +8,8 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+<link rel="preconnect" href="https://i.ibb.co" crossorigin>
+<link rel="dns-prefetch" href="//i.ibb.co">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; img-src 'self' data: blob: https://i.ibb.co; script-src 'self' 'unsafe-inline' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; connect-src 'self' https://firestore.googleapis.com https://securetoken.googleapis.com https://identitytoolkit.googleapis.com https://firebaseinstallations.googleapis.com; font-src 'self' data:; media-src 'none'; form-action 'self' https://wa.me;">
 <style>
 :root{--bg:#05060d;--panel:#101326;--purple:#8b35ff;--purple2:#b86cff;--text:#eef0f8;--muted:#9da4bd;--border:rgba(255,255,255,.09)}
@@ -69,16 +71,7 @@ h1 span,.section-title span{color:var(--purple2)}
 .category{font-size:.72rem;color:#d9c8ff;background:rgba(139,53,255,.11);border:1px solid rgba(139,53,255,.2);padding:5px 8px;border-radius:999px}
 .message{text-align:center;color:var(--muted);padding:45px 20px;border:1px dashed var(--border);border-radius:18px;grid-column:1/-1}
 
-.product-modal{display:none;position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.72);backdrop-filter:blur(7px);padding:20px;align-items:center;justify-content:center}
-.product-modal.open{display:flex}
-.product-modal-box{position:relative;width:min(520px,100%);max-height:90vh;overflow:auto;background:#101326;border:1px solid rgba(184,108,255,.3);border-radius:22px;box-shadow:0 25px 80px rgba(0,0,0,.5);padding:20px}
-.product-modal-close{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:#171a2d;color:white;font-size:1.5rem;cursor:pointer;z-index:2}
-.product-modal-image{width:100%;aspect-ratio:1/1;background:#0a0c17;border-radius:15px;overflow:hidden;margin-bottom:18px}
-.product-modal-image img{width:100%;height:100%;object-fit:contain}
-.product-modal-box h2{font-size:1.5rem;margin-bottom:9px}
-.product-modal-description{color:var(--muted);line-height:1.65;margin-bottom:15px}
-.product-modal-price{font-size:1.25rem;font-weight:850;margin-bottom:18px}
-.product-modal-buy{width:100%;text-align:center}
+.product-detail-page{display:none;padding:42px 0 70px}.product-detail-page.active{display:block;animation:pageIn .25s ease}.product-detail-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}.product-back{border:1px solid var(--border);background:#171a2d;color:var(--text);padding:10px 15px;border-radius:11px;font-weight:750;cursor:pointer}.product-detail-title{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:6px;line-height:1.1}.product-detail-subtitle{color:var(--muted);font-size:.9rem}.product-detail-main{display:grid;grid-template-columns:minmax(280px,1fr) minmax(320px,1fr);gap:20px;align-items:stretch}.product-detail-card{background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--border);border-radius:22px;overflow:hidden}.product-detail-gallery{position:relative;aspect-ratio:1/1;background:#0a0c17;overflow:hidden}.product-detail-gallery img{width:100%;height:100%;object-fit:contain;display:block}.product-detail-info{padding:26px;display:flex;flex-direction:column;justify-content:center}.product-detail-info h2{font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:10px}.product-detail-description{color:var(--muted);line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:18px}.product-detail-price{font-size:1.35rem;font-weight:850;margin-bottom:18px}.product-detail-buy{width:100%;text-align:center}.product-rules{margin-top:20px;padding:26px;background:linear-gradient(145deg,rgba(139,53,255,.11),rgba(255,255,255,.018));border:1px solid rgba(184,108,255,.25);border-radius:22px}.product-rules h3{font-size:1.2rem;margin-bottom:12px}.product-rules-content{color:var(--muted);line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere}.product-detail-gallery .gallery-arrow{display:none}.product-detail-gallery .gallery-arrow.show{display:flex}@media(max-width:760px){.product-detail-main{grid-template-columns:1fr}.product-detail-info{padding:21px}.product-detail-page{padding-top:28px}.product-detail-top{align-items:flex-start;flex-direction:column}.product-back{width:100%}}
 
 .contact-box{background:linear-gradient(145deg,rgba(139,53,255,.12),rgba(255,255,255,.02));border:1px solid rgba(139,53,255,.28);border-radius:28px;padding:45px;text-align:center}
 .contact-box h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:12px}.contact-box p{color:var(--muted);max-width:620px;margin:0 auto 25px;line-height:1.7}
@@ -208,21 +201,7 @@ footer{padding:35px 0;border-top:1px solid var(--border);color:var(--muted);font
 </main>
 
 
-<div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
-  <div class="product-modal-box">
-    <button class="product-modal-close" id="modalClose" type="button" aria-label="Close">×</button>
-    <div class="product-modal-gallery">
-      <button class="gallery-arrow gallery-prev" id="galleryPrev" type="button" aria-label="Previous image">‹</button>
-      <img id="modalImage" src="" alt="">
-      <button class="gallery-arrow gallery-next" id="galleryNext" type="button" aria-label="Next image">›</button>
-      <div class="gallery-counter" id="galleryCounter"></div>
-    </div>
-    <h2 id="modalProductName"></h2>
-    <p class="product-modal-description" id="modalDescription"></p>
-    <div class="product-modal-price" id="modalPrice"></div>
-    <a class="btn btn-primary product-modal-buy" id="modalBuy" href="#" target="_blank" rel="noopener">Buy Now on WhatsApp</a>
-  </div>
-</div>
+<section class="product-detail-page" id="productDetailPage" aria-live="polite"><div class="container"><div class="product-detail-top"><div><div class="eyebrow">PRODUCT DETAILS</div><h1 class="product-detail-title" id="detailProductName"></h1><p class="product-detail-subtitle" id="detailCategory"></p></div><button class="product-back" id="detailBack" type="button">← Back to Catalogue</button></div><div class="product-detail-main"><div class="product-detail-card"><div class="product-detail-gallery"><button class="gallery-arrow gallery-prev" id="detailPrev" type="button" aria-label="Previous image">‹</button><img id="detailImage" src="" alt=""><button class="gallery-arrow gallery-next" id="detailNext" type="button" aria-label="Next image">›</button><div class="gallery-counter" id="detailCounter"></div></div></div><div class="product-detail-card product-detail-info"><h2>Description</h2><p class="product-detail-description" id="detailDescription"></p><div class="product-detail-price" id="detailPrice"></div><a class="btn btn-primary product-detail-buy" id="detailBuy" href="#" target="_blank" rel="noopener">Buy Now on WhatsApp</a></div></div><div class="product-rules"><h3>Rules &amp; Regulations</h3><div class="product-rules-content" id="detailRules"></div></div></div></section>
 
 <footer><div class="container footer-row"><div>© 2026 CyPher_DeaL. All rights reserved.</div><div>Premium • Secure • Affordable</div></div></footer>
 
@@ -256,6 +235,30 @@ let products=[];
 
 const pages={home:document.getElementById("page-home"),catalogue:document.getElementById("page-catalogue"),why:document.getElementById("page-why"),contact:document.getElementById("page-contact")};
 const navButtons=[...document.querySelectorAll(".nav-btn")];
+let cypherCurrentPage="home";
+let cypherHistoryReady=false;
+function setupBrowserBackHandling(){
+  // Always start on Home after a full page refresh. The catalogue/product view
+  // is an in-page SPA view and should never be restored from browser history
+  // or the URL hash after reload.
+  history.replaceState({cypherCatalogue:true,page:"home",modal:false},"",location.href.split("#")[0]);
+  cypherHistoryReady=true;
+  window.addEventListener("popstate",()=>{
+    const state=history.state;
+    if(detailPage && detailPage.classList.contains("active")){
+      if(state && state.product){
+        const product=products.find(p=>p.id===state.product);
+        if(product) openProductDetails(product,true);
+      }else{
+        closeProductDetails(true);
+      }
+      return;
+    }
+    if(state && state.cypherCatalogue && state.page){
+      showPage(state.page,true);
+    }
+  });
+}
 
 function showPage(name, fromHistory=false){
   const pageName=pages[name] ? name : "home";
@@ -283,236 +286,7 @@ function safe(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&
 const grid=document.getElementById("productGrid"),search=document.getElementById("search"),category=document.getElementById("category");
 
 
-const whatsappNumber="918132853714";
-const productModal=document.getElementById("productModal");
-const modalClose=document.getElementById("modalClose");
-const modalImage=document.getElementById("modalImage");
-const modalProductName=document.getElementById("modalProductName");
-const modalDescription=document.getElementById("modalDescription");
-const modalPrice=document.getElementById("modalPrice");
-const modalBuy=document.getElementById("modalBuy");
-const galleryPrev=document.getElementById("galleryPrev");
-const galleryNext=document.getElementById("galleryNext");
-const galleryCounter=document.getElementById("galleryCounter");
-let currentGalleryImages=[];
-let currentGalleryIndex=0;
-
-// Cache ImgBB images in the browser so gallery navigation is instant
-// after the product is opened or comes near the customer's viewport.
-const imagePreloadCache=new Map();
-
-function preloadImage(url){
-  if(!url) return;
-  if(imagePreloadCache.has(url)) return;
-  const img=new Image();
-  img.decoding="async";
-  img.src=url;
-  imagePreloadCache.set(url,img);
-}
-
-function preloadProductImages(product){
-  normalizeProductImages(product).forEach(preloadImage);
-}
-
-function normalizeProductImages(product){
-  let images=[];
-
-  const raw=product.imageUrls;
-
-  if(Array.isArray(raw)){
-    images=raw;
-  }else if(raw && typeof raw==="object"){
-    images=Object.keys(raw).sort((a,b)=>{
-      const na=Number(a), nb=Number(b);
-      return Number.isFinite(na)&&Number.isFinite(nb) ? na-nb : a.localeCompare(b);
-    }).map(k=>raw[k]);
-  }else if(typeof raw==="string" && raw.trim()){
-    const text=raw.trim();
-    try{
-      const parsed=JSON.parse(text);
-      if(Array.isArray(parsed)) images=parsed;
-      else if(parsed && typeof parsed==="object") images=Object.values(parsed);
-      else images=text.split(/\s*,\s*|\n+/);
-    }catch(e){
-      images=text.split(/\s*,\s*|\n+/);
-    }
-  }
-
-  // Always include legacy imageUrl if it is not already present.
-  if(product.imageUrl){
-    images.unshift(product.imageUrl);
-  }
-
-  return [...new Set(images.map(v=>String(v||"").trim()).filter(Boolean))];
-}
-
-
-function openProductModal(product){
-  currentGalleryImages=normalizeProductImages(product);
-  currentGalleryIndex=0;
-
-  // Display image 1 immediately and start all remaining downloads in parallel.
-  updateGallery();
-  preloadProductImages(product);
-
-  modalProductName.textContent=product.name||"";
-  modalDescription.textContent=product.description||"";
-  modalPrice.textContent=product.price ? "Rs. "+product.price : "";
-
-  const message =
-    "Hei hi ka duh deuh a engtia bawhzui chi nge ...\n\n"+
-    "Product: "+(product.name||"")+"\n"+
-    "Price: "+(product.price ? "Rs. "+product.price : "")+"\n"+
-    "Pictures: "+currentGalleryImages.join("\n");
-
-  modalBuy.href="https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(message);
-  productModal.classList.add("open");
-  document.body.style.overflow="hidden";
-
-  // Give the modal its own history entry so Browser Back closes the modal
-  // first, without changing the catalogue page or leaving the website.
-  if(cypherHistoryReady && !cypherModalHistory){
-    history.pushState({cypherCatalogue:true,page:cypherCurrentPage,modal:true}, "", location.href);
-    cypherModalHistory=true;
-  }
-}
-
-
-function updateGallery(){
-  const total=currentGalleryImages.length;
-  if(!total){
-    modalImage.removeAttribute("src");
-    galleryPrev.classList.remove("show");
-    galleryNext.classList.remove("show");
-    galleryCounter.classList.remove("show");
-    return;
-  }
-
-  currentGalleryIndex=(currentGalleryIndex+total)%total;
-  modalImage.src=currentGalleryImages[currentGalleryIndex];
-  modalImage.alt=modalProductName.textContent||"Product";
-
-  const multiple=total>1;
-  galleryPrev.classList.toggle("show",multiple);
-  galleryNext.classList.toggle("show",multiple);
-  galleryCounter.classList.toggle("show",multiple);
-
-  if(multiple){
-    galleryCounter.textContent=`${currentGalleryIndex+1} / ${total}`;
-    // Keep the adjacent images hot in cache for instant left/right navigation.
-    preloadImage(currentGalleryImages[(currentGalleryIndex+1)%total]);
-    preloadImage(currentGalleryImages[(currentGalleryIndex-1+total)%total]);
-  }
-}
-
-
-galleryPrev.addEventListener("click",e=>{
-  e.stopPropagation();
-  if(currentGalleryImages.length>1){
-    currentGalleryIndex=(currentGalleryIndex-1+currentGalleryImages.length)%currentGalleryImages.length;
-    updateGallery();
-  }
-});
-
-
-let galleryTouchStartX=0;
-modalImage.addEventListener("touchstart",e=>{
-  galleryTouchStartX=e.changedTouches[0].screenX;
-},{passive:true});
-modalImage.addEventListener("touchend",e=>{
-  if(currentGalleryImages.length<2)return;
-  const dx=e.changedTouches[0].screenX-galleryTouchStartX;
-  if(Math.abs(dx)<40)return;
-  currentGalleryIndex=dx<0
-    ? (currentGalleryIndex+1)%currentGalleryImages.length
-    : (currentGalleryIndex-1+currentGalleryImages.length)%currentGalleryImages.length;
-  updateGallery();
-},{passive:true});
-
-galleryNext.addEventListener("click",e=>{
-  e.stopPropagation();
-  if(currentGalleryImages.length>1){
-    currentGalleryIndex=(currentGalleryIndex+1)%currentGalleryImages.length;
-    updateGallery();
-  }
-});
-
-
-function closeProductModal(fromHistory=false){
-  if(!productModal.classList.contains("open")) return;
-
-  // When the user clicks X or the backdrop, remove the modal's history entry
-  // as well. When Browser Back caused the close, do not call history.back() again.
-  if(cypherHistoryReady && cypherModalHistory && !fromHistory){
-    cypherModalHistory=false;
-    history.back();
-    return;
-  }
-
-  productModal.classList.remove("open");
-  document.body.style.overflow="";
-  cypherModalHistory=false;
-}
-
-modalClose.addEventListener("click",()=>closeProductModal());
-productModal.addEventListener("click",e=>{
-  if(e.target===productModal) closeProductModal();
-});
-
-// Robust browser Back/Forward handling.
-// Each in-site page gets exactly one history entry. Browser Back restores
-// the previous page; it never pushes a new entry while handling popstate.
-// The Home entry remains the boundary, so Back from Home can leave the site.
-let cypherHistoryReady=false;
-let cypherCurrentPage="home";
-let cypherModalHistory=false;
-
-function setupBrowserBackHandling(){
-  if(cypherHistoryReady)return;
-
-  // Establish a single, known starting point without adding a new entry.
-  cypherCurrentPage=Object.keys(pages).find(key=>pages[key]?.classList.contains("active")) || "home";
-  history.replaceState({cypherCatalogue:true,page:cypherCurrentPage,modal:false}, "", location.href);
-  cypherHistoryReady=true;
-
-  window.addEventListener("popstate",event=>{
-    const state=event.state;
-
-    // A modal has its own history entry. Back therefore closes only the modal
-    // and leaves the customer on the same catalogue page.
-    if(state && state.cypherCatalogue && state.modal){
-      // This state is only reached through Forward; keep the modal closed here.
-      if(productModal.classList.contains("open")) closeProductModal(true);
-      cypherModalHistory=true;
-      return;
-    }
-
-    // Restore the page represented by the history entry. If the browser is
-    // returning to an external/non-site entry, let the browser leave normally.
-    if(state && state.cypherCatalogue && pages[state.page]){
-      if(productModal.classList.contains("open")) closeProductModal(true);
-      cypherModalHistory=false;
-      showPage(state.page,true);
-    }else if(productModal.classList.contains("open")){
-      closeProductModal(true);
-    }
-  });
-}
-
-
-document.addEventListener("keydown",e=>{
-  if(!productModal.classList.contains("open")) return;
-  if(e.key==="Escape") closeProductModal();
-  if(e.key==="ArrowLeft" && currentGalleryImages.length>1){
-    currentGalleryIndex=(currentGalleryIndex-1+currentGalleryImages.length)%currentGalleryImages.length;
-    updateGallery();
-  }
-  if(e.key==="ArrowRight" && currentGalleryImages.length>1){
-    currentGalleryIndex=(currentGalleryIndex+1)%currentGalleryImages.length;
-    updateGallery();
-  }
-});
-
+const whatsappNumber="918132853714";const detailPage=document.getElementById("productDetailPage"),detailBack=document.getElementById("detailBack"),detailImage=document.getElementById("detailImage"),detailProductName=document.getElementById("detailProductName"),detailCategory=document.getElementById("detailCategory"),detailDescription=document.getElementById("detailDescription"),detailPrice=document.getElementById("detailPrice"),detailRules=document.getElementById("detailRules"),detailBuy=document.getElementById("detailBuy"),detailPrev=document.getElementById("detailPrev"),detailNext=document.getElementById("detailNext"),detailCounter=document.getElementById("detailCounter");let currentGalleryImages=[],currentGalleryIndex=0,detailProduct=null,detailHistory=false;const imagePreloadCache=new Map();function preloadImage(url){if(!url||imagePreloadCache.has(url))return;const img=new Image();img.decoding="async";img.loading="eager";img.src=url;imagePreloadCache.set(url,img)}function normalizeProductImages(product){let images=[],raw=product.imageUrls;if(Array.isArray(raw))images=raw;else if(raw&&typeof raw==="object")images=Object.keys(raw).sort((a,b)=>{const na=Number(a),nb=Number(b);return Number.isFinite(na)&&Number.isFinite(nb)?na-nb:a.localeCompare(b)}).map(k=>raw[k]);else if(typeof raw==="string"&&raw.trim()){const text=raw.trim();try{const parsed=JSON.parse(text);if(Array.isArray(parsed))images=parsed;else if(parsed&&typeof parsed==="object")images=Object.values(parsed);else images=text.split(/\s*,\s*|\n+/)}catch(e){images=text.split(/\s*,\s*|\n+/)}}if(product.imageUrl)images.unshift(product.imageUrl);return[...new Set(images.map(v=>String(v||"").trim()).filter(Boolean))]}function preloadUrlsForProduct(product){return normalizeProductImages(product)}function preloadProductImages(product){normalizeProductImages(product).forEach(preloadImage)}function warmImageCache(urls){const unique=[...new Set(urls||[])].filter(Boolean);let index=0;const batchSize=8;function nextBatch(){const end=Math.min(index+batchSize,unique.length);for(;index<end;index++)preloadImage(unique[index]);if(index<unique.length){if("requestIdleCallback" in window)requestIdleCallback(nextBatch,{timeout:1200});else setTimeout(nextBatch,40)}}nextBatch()}function updateDetailGallery(){const total=currentGalleryImages.length;if(!total){detailImage.removeAttribute("src");detailPrev.classList.remove("show");detailNext.classList.remove("show");detailCounter.classList.remove("show");return}currentGalleryIndex=(currentGalleryIndex+total)%total;detailImage.src=currentGalleryImages[currentGalleryIndex];detailImage.alt=detailProduct?.name||"Product";const multiple=total>1;detailPrev.classList.toggle("show",multiple);detailNext.classList.toggle("show",multiple);detailCounter.classList.toggle("show",multiple);if(multiple){detailCounter.textContent=`${currentGalleryIndex+1} / ${total}`;preloadImage(currentGalleryImages[(currentGalleryIndex+1)%total]);preloadImage(currentGalleryImages[(currentGalleryIndex-1+total)%total])}}function openProductDetails(product,fromHistory=false){if(!product)return;detailProduct=product;currentGalleryImages=normalizeProductImages(product);currentGalleryIndex=0;document.querySelectorAll(".page").forEach(el=>el.classList.remove("active"));document.querySelectorAll(".nav-btn").forEach(b=>b.classList.remove("active"));document.getElementById("navLinks").classList.remove("open");detailProductName.textContent=product.name||"Untitled product";detailCategory.textContent=product.category||"";detailDescription.textContent=product.description||"No description available.";detailPrice.textContent=product.price?"Rs. "+product.price:"";detailRules.textContent=product.rules||product.rulesAndRegulations||"Rules and regulations for this product will be displayed here.";const message="Hei hi ka duh deuh a engtia bawhzui chi nge ...\n\nProduct: "+(product.name||"")+"\nPrice: "+(product.price?"Rs. "+product.price:"");detailBuy.href="https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(message);updateDetailGallery();preloadProductImages(product);detailPage.classList.add("active");window.scrollTo({top:0,behavior:"smooth"});if(cypherHistoryReady&&!fromHistory&&!detailHistory){history.pushState({cypherCatalogue:true,page:cypherCurrentPage,product:product.id},"",location.href.split("#")[0]+"#product="+encodeURIComponent(product.id||""));detailHistory=true}}function closeProductDetails(fromHistory=false){if(!detailPage.classList.contains("active"))return;if(cypherHistoryReady&&detailHistory&&!fromHistory){detailHistory=false;history.back();return}detailPage.classList.remove("active");detailProduct=null;detailHistory=false;history.replaceState({cypherCatalogue:true,page:cypherCurrentPage,modal:false},"",location.href.split("#")[0]);showPage(cypherCurrentPage||"catalogue",true)}detailBack.addEventListener("click",()=>closeProductDetails());detailPrev.addEventListener("click",()=>{if(currentGalleryImages.length>1){currentGalleryIndex=(currentGalleryIndex-1+currentGalleryImages.length)%currentGalleryImages.length;updateDetailGallery()}});detailNext.addEventListener("click",()=>{if(currentGalleryImages.length>1){currentGalleryIndex=(currentGalleryIndex+1)%currentGalleryImages.length;updateDetailGallery()}});let detailTouchStartX=0;detailImage.addEventListener("touchstart",e=>{detailTouchStartX=e.changedTouches[0].screenX},{passive:true});detailImage.addEventListener("touchend",e=>{if(currentGalleryImages.length<2)return;const dx=e.changedTouches[0].screenX-detailTouchStartX;if(Math.abs(dx)<40)return;currentGalleryIndex=dx<0?(currentGalleryIndex+1)%currentGalleryImages.length:(currentGalleryIndex-1+currentGalleryImages.length)%currentGalleryImages.length;updateDetailGallery()},{passive:true});
 async function loadProducts(){
   try{
     const snap=await getDocs(query(collection(db,"products"),orderBy("createdAt","desc")));
@@ -520,6 +294,8 @@ async function loadProducts(){
     const cats=[...new Set(products.map(p=>p.category).filter(Boolean))].sort();
     category.innerHTML='<option value="">All categories</option>'+cats.map(c=>`<option value="${safe(c)}">${safe(c)}</option>`).join("");
     renderProducts();
+    // Intentionally do not restore catalogue/product details from the URL on refresh.
+    // A fresh load always starts at Home.
   }catch(e){console.error(e);grid.innerHTML='<div class="message">Unable to load products right now.</div>'}
 }
 function renderProducts(){
@@ -527,32 +303,29 @@ function renderProducts(){
   const list=products.filter(p=>(!term||`${p.name||""} ${p.description||""} ${p.category||""}`.toLowerCase().includes(term))&&(!cat||p.category===cat));
   if(!list.length){grid.innerHTML='<div class="message">No products found.</div>';return}
   window.__visibleProducts=list;
-  grid.innerHTML=list.map((p,i)=>`<article class="product-card" data-product-index="${i}" tabindex="0" role="button" aria-label="View ${safe(p.name||"product")}"><div class="product-image"><img src="${safe(p.imageUrl||"")}" alt="${safe(p.name||"Product")}"></div><div class="product-info"><h3>${safe(p.name||"Untitled product")}</h3><p class="product-description">${safe(p.description||"")}</p><div class="product-meta"><span class="price">${p.price ? "Rs. " + safe(p.price) : ""}</span>${p.category?`<span class="category">${safe(p.category)}</span>`:""}</div></div></article>`).join("");
+  grid.innerHTML=list.map((p,i)=>`<article class="product-card" data-product-index="${i}" tabindex="0" role="button" aria-label="View ${safe(p.name||"product")}"><div class="product-image"><img src="${safe(p.imageUrl||"")}" alt="${safe(p.name||"Product")}" loading="eager" decoding="async"></div><div class="product-info"><h3>${safe(p.name||"Untitled product")}</h3><p class="product-description">${safe(p.description||"")}</p><div class="product-meta"><span class="price">${p.price ? "Rs. " + safe(p.price) : ""}</span>${p.category?`<span class="category">${safe(p.category)}</span>`:""}</div></div></article>`).join("");
 
   grid.querySelectorAll(".product-card").forEach((card,i)=>{
-    card.addEventListener("click",()=>openProductModal(list[i]));
+    card.addEventListener("click",()=>openProductDetails(list[i]));
     card.addEventListener("keydown",e=>{
       if(e.key==="Enter" || e.key===" ") {
         e.preventDefault();
-        openProductModal(list[i]);
+        openProductDetails(list[i]);
       }
     });
   });
 
-  // Preload only products near the viewport, rather than downloading 200+ products at once.
-  if("IntersectionObserver" in window){
-    const observer=new IntersectionObserver(entries=>{
-      entries.forEach(entry=>{
-        if(!entry.isIntersecting)return;
-        const product=window.__visibleProducts?.[Number(entry.target.dataset.productIndex)];
-        if(product) preloadProductImages(product);
-        observer.unobserve(entry.target);
-      });
-    },{rootMargin:"400px"});
-    grid.querySelectorAll(".product-card").forEach(card=>observer.observe(card));
-  }else{
-    window.__visibleProducts.slice(0,8).forEach(preloadProductImages);
-  }
+  // Start downloading ALL product images as soon as the catalogue data arrives.
+  // This keeps product/details navigation smooth for first-time visitors.
+  // Downloads are scheduled in small batches so the page remains responsive.
+  const allImageUrls=[...new Set(products.flatMap(preloadUrlsForProduct).filter(Boolean))];
+  warmImageCache(allImageUrls);
+
+  // Make visible catalogue thumbnails decode immediately as well.
+  grid.querySelectorAll(".product-card img").forEach(img=>{
+    img.loading="eager";
+    img.decoding="async";
+  });
 }
 setupBrowserBackHandling();
 search.addEventListener("input",renderProducts);category.addEventListener("change",renderProducts);loadProducts();
