@@ -48,7 +48,7 @@ import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut } from
 import { getFirestore, collection, doc, onSnapshot, addDoc, updateDoc, setDoc, runTransaction, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
 (()=>{
       "use strict";
-      const app=initializeApp({apiKey:"AIzaSyBwhV4jyl9SJH8Avf58dXpAh1EmLt5k9KE",authDomain:"evella-management.firebaseapp.com",projectId:"evella-management",storageBucket:"evella-management.firebasestorage.app",messagingSenderId:"1032980423465",appId:"1:1032980423465:web:c1727dbea154dcd1b38d38"});
+      const app=initializeApp({apiKey:"AIzaSyBwhV4jyL9SjH8Avf58dXpAh1EmLt5k9KE",authDomain:"evella-management.firebaseapp.com",projectId:"evella-management",storageBucket:"evella-management.firebasestorage.app",messagingSenderId:"1032980423465",appId:"1:1032980423465:web:c1727dbea154dcd1b38d38"});
       const auth=getAuth(app),db=getFirestore(app),allowed=new Set(["Lz1dcmZFTXUGhMZsbdqZ6EOGFZv1","gVqV06bbplbqqdpBtnQkTgqJZqg1"]);
       const business=doc(db,"businesses","evella"),productsCol=collection(business,"products"),salesCol=collection(business,"sales"),expensesCol=collection(business,"expenses"),stockInsCol=collection(business,"stockIns"),settingsDoc=doc(business,"settings","main");
       const emptyData=()=>({products:[],stockIns:[],sales:[],expenses:[],balances:{cash:0,online:0},initialStockImported:false});
@@ -105,3 +105,4 @@ import { getFirestore, collection, doc, onSnapshot, addDoc, updateDoc, setDoc, r
   </script>
 </body>
 </html>
+
