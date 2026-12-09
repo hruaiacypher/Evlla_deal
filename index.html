@@ -73,7 +73,7 @@ function markAppActivity(){const uid=auth.currentUser?.uid;if(!uid)return;localS
 ["pointerdown","keydown","touchstart","click","input"].forEach(type=>document.addEventListener(type,markAppActivity,{passive:true}));document.addEventListener("visibilitychange",()=>{if(!document.hidden&&auth.currentUser)armIdleLogout(auth.currentUser.uid);});
 
 function clearCloud(){stops.forEach(stop=>stop());stops=[];}
-      function cacheKey(uid,key){return "evella:data:"+uid+":"+key;}
+      function cacheKey(uid,key){return "evella:data:"+uid+":"+key+(["sales","expenses","returns"].includes(key)?":v2":"");}
 function catalogVersionKey(uid){return "evella:catalogVersion:"+uid;}
 function readCachedCollection(uid,key){try{const value=JSON.parse(localStorage.getItem(cacheKey(uid,key))||"null");return value&&Array.isArray(value.rows)&&Number(value.lastSync)>0?value:null;}catch{return null;}}
 function writeCachedCollection(uid,key,state){try{localStorage.setItem(cacheKey(uid,key),JSON.stringify(state));}catch(error){console.warn("Local data cache could not be saved.",error);}}
