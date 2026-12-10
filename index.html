@@ -51,7 +51,7 @@
     </main>
   </div>
   <dialog id="edit-dialog" class="edit-dialog"><div class="card-heading"><h2 id="edit-title">Correct record</h2><button class="secondary-btn" type="button" id="edit-close">×</button></div><form id="edit-form" autocomplete="off"><div id="edit-fields" class="form-grid"></div><div class="field edit-reason"><label for="edit-reason">Reason for correction</label><textarea id="edit-reason" name="reason" required maxlength="300"></textarea></div><div class="form-actions"><button class="secondary-btn" type="button" id="edit-cancel">Cancel</button><button class="primary-btn" type="submit">Save changes</button></div></form></dialog><div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  <script async src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
   <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
 import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
