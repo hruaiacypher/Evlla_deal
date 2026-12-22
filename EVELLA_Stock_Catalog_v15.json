@@ -1,0 +1,2962 @@
+{
+  "format": "evella-product-catalog-v1",
+  "firebaseProjectId": "evella-management",
+  "businessId": "evella",
+  "sourceFile": "EVELLA_Current_Stock_2026-12-22.xlsx",
+  "productCount": 295,
+  "products": [
+    {
+      "productId": "0001",
+      "productCode": "NH49835873",
+      "category": "Earring",
+      "quality": "304,18K,AA,PVD",
+      "name": "Cross Hoop",
+      "color": "Gold",
+      "costPrice": 283,
+      "sellingPrice": 670
+    },
+    {
+      "productId": "0002",
+      "productCode": "NH57383141",
+      "category": "Earring",
+      "quality": "WP,NT,Alloy",
+      "name": "Flower Pear",
+      "color": "Gold",
+      "costPrice": 56,
+      "sellingPrice": 180
+    },
+    {
+      "productId": "0003",
+      "productCode": "NH52669599",
+      "category": "Bracelet",
+      "quality": "WP,NT,TS",
+      "name": "Dainty Layer",
+      "color": "Silver",
+      "costPrice": 71,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0004",
+      "productCode": "NH53066135",
+      "category": "Bracelet",
+      "quality": "NT,WP,TS",
+      "name": "Lucky Clover",
+      "color": "Gold",
+      "costPrice": 104,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0005",
+      "productCode": "NH51376339",
+      "category": "Earring",
+      "quality": "WP,R18K,PVD,304",
+      "name": "Sakura Blue",
+      "color": "Gold + White",
+      "costPrice": 360,
+      "sellingPrice": 820
+    },
+    {
+      "productId": "0006",
+      "productCode": "NH55096058",
+      "category": "Necklace",
+      "quality": "WP,NT,304",
+      "name": "Butterfly",
+      "color": "Gold",
+      "costPrice": 84,
+      "sellingPrice": 270
+    },
+    {
+      "productId": "0007",
+      "productCode": "NH55151341",
+      "category": "Bracelet",
+      "quality": "WP,NT,TS",
+      "name": "Starlight",
+      "color": "Silver",
+      "costPrice": 137,
+      "sellingPrice": 320
+    },
+    {
+      "productId": "0008",
+      "productCode": "NH54378761",
+      "category": "Earring",
+      "quality": "WP,NT,Alloy",
+      "name": "Pow Pearl",
+      "color": "Gold",
+      "costPrice": 101,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0009",
+      "productCode": "NH55637366",
+      "category": "Bracelet",
+      "quality": "WP,NT,TS",
+      "name": "Butterfly",
+      "color": "Gold",
+      "costPrice": 86,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0010",
+      "productCode": "NH51376340",
+      "category": "Earring",
+      "quality": "WP,R18K,PVD,304",
+      "name": "Sakura Blue",
+      "color": "Gold + Pink",
+      "costPrice": 360,
+      "sellingPrice": 820
+    },
+    {
+      "productId": "0011",
+      "productCode": "NH55128031",
+      "category": "Bracelet",
+      "quality": "WP,NT,TS",
+      "name": "White Butterfly",
+      "color": "Silver",
+      "costPrice": 99,
+      "sellingPrice": 280
+    },
+    {
+      "productId": "0012",
+      "productCode": "NH55128033",
+      "category": "Bracelet",
+      "quality": "WP,NT,TS",
+      "name": "Melody",
+      "color": "Silver",
+      "costPrice": 69,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0013",
+      "productCode": "NH55128035",
+      "category": "Bracelet",
+      "quality": "WP,NT,TS",
+      "name": "Four Leave",
+      "color": "Silver",
+      "costPrice": 69,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0014",
+      "productCode": "NH55128034",
+      "category": "Bracelet",
+      "quality": "NT,WP,TS",
+      "name": "Lucky Clover",
+      "color": "Silver",
+      "costPrice": 69,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0015",
+      "productCode": "NH54093595",
+      "category": "Necklace",
+      "quality": "WP,NT",
+      "name": "3 Layer",
+      "color": "Gold",
+      "costPrice": 28,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0016",
+      "productCode": "NH52816004",
+      "category": "Earring",
+      "quality": "WP,NT,304,R14K,PVD",
+      "name": "Dew Drop",
+      "color": "Gold",
+      "costPrice": 307,
+      "sellingPrice": 720
+    },
+    {
+      "productId": "0017",
+      "productCode": "NH52816005",
+      "category": "Earring",
+      "quality": "WP,NT,304,R14K,PVD",
+      "name": "Dew Drop",
+      "color": "Silver",
+      "costPrice": 257,
+      "sellingPrice": 720
+    },
+    {
+      "productId": "0018",
+      "productCode": "NH55150989",
+      "category": "Ring",
+      "quality": "WP,NT,TS",
+      "name": "Solitaire (7)",
+      "color": "Silver",
+      "costPrice": 121,
+      "sellingPrice": 300
+    },
+    {
+      "productId": "0019",
+      "productCode": "NH44517727",
+      "category": "Necklace",
+      "quality": "NT,WP,304",
+      "name": "Beads Y",
+      "color": "Gold",
+      "costPrice": 124,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0020",
+      "productCode": "NH58105441",
+      "category": "Necklace",
+      "quality": "WP,NT,TS",
+      "name": "Aura Y",
+      "color": "Gold",
+      "costPrice": 198,
+      "sellingPrice": 470
+    },
+    {
+      "productId": "0021",
+      "productCode": "NH55150988",
+      "category": "Ring",
+      "quality": "WP,NT,TS",
+      "name": "Solitaire (6)",
+      "color": "Silver",
+      "costPrice": 121,
+      "sellingPrice": 300
+    },
+    {
+      "productId": "0022",
+      "productCode": "NH52542213",
+      "category": "Earring",
+      "quality": "WP,NT,304,18K",
+      "name": "Classic Hoop",
+      "color": "Gold",
+      "costPrice": 116,
+      "sellingPrice": 270
+    },
+    {
+      "productId": "0023",
+      "productCode": "NH55806477",
+      "category": "Bracelet",
+      "quality": "WP,NT,304",
+      "name": "Mens Chain",
+      "color": "Silver",
+      "costPrice": 295,
+      "sellingPrice": 620
+    },
+    {
+      "productId": "0024",
+      "productCode": "NH55153601",
+      "category": "Ring",
+      "quality": "WP,NT,TS,18K",
+      "name": "Thin Simple (7)",
+      "color": "Gold",
+      "costPrice": 69,
+      "sellingPrice": 180
+    },
+    {
+      "productId": "0025",
+      "productCode": "NH50852357",
+      "category": "Ring",
+      "quality": "WP,NT,TS",
+      "name": "Spark (6)",
+      "color": "Gold",
+      "costPrice": 0,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0026",
+      "productCode": "NH50852358",
+      "category": "Ring",
+      "quality": "WP,NT,TS",
+      "name": "Spark (7)",
+      "color": "Gold",
+      "costPrice": 179,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0027",
+      "productCode": "NH56968194",
+      "category": "Ring",
+      "quality": "WP,NT,TS",
+      "name": "Lords Player (8)",
+      "color": "Silver",
+      "costPrice": 59,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0028",
+      "productCode": "NH55153600",
+      "category": "Ring",
+      "quality": "WP,NT,TS,18K",
+      "name": "Thin Simple (6)",
+      "color": "Gold",
+      "costPrice": 69,
+      "sellingPrice": 180
+    },
+    {
+      "productId": "0029",
+      "productCode": "NH52696562",
+      "category": "Necklace",
+      "quality": "WP,NT,304",
+      "name": "Cross Pendant",
+      "color": "Gold",
+      "costPrice": 94,
+      "sellingPrice": 220
+    },
+    {
+      "productId": "0030",
+      "productCode": "NH56968193",
+      "category": "Ring",
+      "quality": "WP,NT,TS",
+      "name": "Lords Player (9)",
+      "color": "Silver",
+      "costPrice": 59,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0031",
+      "productCode": "NH44949137",
+      "category": "Ring",
+      "quality": "WP,NT,R14K,PVD",
+      "name": "Minimal (open)",
+      "color": "Gold",
+      "costPrice": 56,
+      "sellingPrice": 200
+    },
+    {
+      "productId": "0032",
+      "productCode": "NH58358377",
+      "category": "Bracelet",
+      "quality": "WP,NT",
+      "name": "Stack",
+      "color": "Gold",
+      "costPrice": 121,
+      "sellingPrice": 280
+    },
+    {
+      "productId": "0033",
+      "productCode": "NH52161981",
+      "category": "Earring",
+      "quality": "WP,R18K,PVD,304",
+      "name": "Butterfly Pearl",
+      "color": "Gold",
+      "costPrice": 167,
+      "sellingPrice": 420
+    },
+    {
+      "productId": "0034",
+      "productCode": "NH56392903",
+      "category": "Necklace",
+      "quality": "WP,NT,304",
+      "name": "Snake Chain",
+      "color": "Silver",
+      "costPrice": 32,
+      "sellingPrice": 170
+    },
+    {
+      "productId": "0035",
+      "productCode": "NH56392904",
+      "category": "Necklace",
+      "quality": "WP,NT,304",
+      "name": "Snake Chain",
+      "color": "Silver",
+      "costPrice": 34,
+      "sellingPrice": 170
+    },
+    {
+      "productId": "0036",
+      "productCode": "NH50949294",
+      "category": "Earring",
+      "quality": "WP,NT,304",
+      "name": "Hoop 40mm",
+      "color": "Silver",
+      "costPrice": 80,
+      "sellingPrice": 220
+    },
+    {
+      "productId": "0037",
+      "productCode": "NH50949295",
+      "category": "Earring",
+      "quality": "WP,NT,304",
+      "name": "Hoop 50mm",
+      "color": "Silver",
+      "costPrice": 80,
+      "sellingPrice": 220
+    },
+    {
+      "productId": "0038",
+      "productCode": "NH50949293",
+      "category": "Earring",
+      "quality": "WP,NT,304",
+      "name": "Hoop 30mm",
+      "color": "Silver",
+      "costPrice": 75,
+      "sellingPrice": 220
+    },
+    {
+      "productId": "0039",
+      "productCode": "NH55153599",
+      "category": "Ring",
+      "quality": "WP,NT,TS,18K",
+      "name": "Thin Simple (5)",
+      "color": "Gold",
+      "costPrice": 69,
+      "sellingPrice": 180
+    },
+    {
+      "productId": "0040",
+      "productCode": "NH50852363",
+      "category": "Ring",
+      "quality": "WP,NT,TS",
+      "name": "Spark (6)",
+      "color": "Silver",
+      "costPrice": 169,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0041",
+      "productCode": "NH50852364",
+      "category": "Ring",
+      "quality": "WP,NT,TS",
+      "name": "Spark (7)",
+      "color": "Silver",
+      "costPrice": 179,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0042",
+      "productCode": "NH52574273",
+      "category": "Necklace",
+      "quality": "WP,PVD,TS",
+      "name": "Rose Pendant",
+      "color": "Gold",
+      "costPrice": 112,
+      "sellingPrice": 320
+    },
+    {
+      "productId": "0043",
+      "productCode": "NH55838777",
+      "category": "Ring",
+      "quality": "WP,PVD,TS",
+      "name": "Snake",
+      "color": "Gold",
+      "costPrice": 42,
+      "sellingPrice": 170
+    },
+    {
+      "productId": "0044",
+      "productCode": "NH55838778",
+      "category": "Ring",
+      "quality": "WP,PVD,TS",
+      "name": "Snake",
+      "color": "Silver",
+      "costPrice": 33,
+      "sellingPrice": 170
+    },
+    {
+      "productId": "0045",
+      "productCode": "NH59700736",
+      "category": "Ring",
+      "quality": "PVD,R18K,WP",
+      "name": "Thick Vine (open)",
+      "color": "Gold",
+      "costPrice": 120,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0046",
+      "productCode": "NH59700739",
+      "category": "Ring",
+      "quality": "PVD,R18K,WP",
+      "name": "Small Vine (open)",
+      "color": "Gold",
+      "costPrice": 109,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0047",
+      "productCode": "NH53071721",
+      "category": "Bracelet",
+      "quality": "WP,R18K,PVD,TS",
+      "name": "Snake Chain",
+      "color": "Gold",
+      "costPrice": 62,
+      "sellingPrice": 300
+    },
+    {
+      "productId": "0048",
+      "productCode": "NH54142270",
+      "category": "Ring",
+      "quality": "WP.NT.TS",
+      "name": "Wheat Patter (6)",
+      "color": "Gold",
+      "costPrice": 46,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0049",
+      "productCode": "NH54142271",
+      "category": "Ring",
+      "quality": "WP.NT.TS",
+      "name": "WheatPatter (7)",
+      "color": "Gold",
+      "costPrice": 46,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0050",
+      "productCode": "NH53071720",
+      "category": "Bracelet",
+      "quality": "WP.PVD.TS.304SS",
+      "name": "Snake Chain",
+      "color": "Silver",
+      "costPrice": 49,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0051",
+      "productCode": "NH50949304",
+      "category": "Earring",
+      "quality": "WP.PVD.304SS",
+      "name": "Hoop 40mm",
+      "color": "Gold",
+      "costPrice": 81,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0052",
+      "productCode": "NH50949305",
+      "category": "Earring",
+      "quality": "WP.PVD.304SS",
+      "name": "Hoop 50mm",
+      "color": "Gold",
+      "costPrice": 81,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0053",
+      "productCode": "NH52910163",
+      "category": "Earring",
+      "quality": "WP.R18K.PVD.304 SS",
+      "name": "Crystal Hoop",
+      "color": "Rose Gold",
+      "costPrice": 239,
+      "sellingPrice": 530
+    },
+    {
+      "productId": "0054",
+      "productCode": "NH50949303",
+      "category": "Earring",
+      "quality": "WP.PVD.304SS",
+      "name": "Hoop 30mm",
+      "color": "Gold",
+      "costPrice": 81,
+      "sellingPrice": 220
+    },
+    {
+      "productId": "0055",
+      "productCode": "NH51701084",
+      "category": "Ring",
+      "quality": "WP.NT.304SS",
+      "name": "Thin Diamond (5)",
+      "color": "Gold",
+      "costPrice": 30,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0056",
+      "productCode": "NH54142274",
+      "category": "Ring",
+      "quality": "WP.NT.TS",
+      "name": "Wheat pattern (6)",
+      "color": "Silver",
+      "costPrice": 74,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0057",
+      "productCode": "NH51701085",
+      "category": "Ring",
+      "quality": "WP.NT.304SS",
+      "name": "Thin Diamond (6)",
+      "color": "Gold",
+      "costPrice": 30,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0058",
+      "productCode": "NH54142275",
+      "category": "Ring",
+      "quality": "WP.NT.TS",
+      "name": "Wheat pattern (7)",
+      "color": "Silver",
+      "costPrice": 74,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0059",
+      "productCode": "NH51900351",
+      "category": "Ring",
+      "quality": "WP. PVD. TS. R18K",
+      "name": "3 Diamond (7)",
+      "color": "Gold",
+      "costPrice": 43,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0060",
+      "productCode": "NH47927860",
+      "category": "Earring",
+      "quality": "WP. R18K.304.PVD",
+      "name": "Hoop",
+      "color": "Gold",
+      "costPrice": 30,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0061",
+      "productCode": "NH53508631",
+      "category": "Bracelet",
+      "quality": "304.PVD.",
+      "name": "Snake chain (0.9mm)",
+      "color": "Gold",
+      "costPrice": 21,
+      "sellingPrice": 280
+    },
+    {
+      "productId": "0062",
+      "productCode": "NH51900350",
+      "category": "Ring",
+      "quality": "WP. PVD. TS. R18K",
+      "name": "3 Diamond (6)",
+      "color": "Gold",
+      "costPrice": 43,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0063",
+      "productCode": "NH56585788",
+      "category": "Bracelet",
+      "quality": "TS. PVD",
+      "name": "Star",
+      "color": "Silver",
+      "costPrice": 73,
+      "sellingPrice": 370
+    },
+    {
+      "productId": "0064",
+      "productCode": "NH51696639",
+      "category": "Earring",
+      "quality": "AA. WP. 304",
+      "name": "Hoop (20mm)",
+      "color": "Silver",
+      "costPrice": 60,
+      "sellingPrice": 280
+    },
+    {
+      "productId": "0065",
+      "productCode": "NH51696638",
+      "category": "Earring",
+      "quality": "AA. WP. 304",
+      "name": "Hoop (18mm)",
+      "color": "Silver",
+      "costPrice": 60,
+      "sellingPrice": 280
+    },
+    {
+      "productId": "0066",
+      "productCode": "NH31508288",
+      "category": "Bracelet",
+      "quality": "WP. PVD. TS",
+      "name": "Chip",
+      "color": "Gold",
+      "costPrice": 45,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0067",
+      "productCode": "NH53033561",
+      "category": "Necklace",
+      "quality": "WP. TS. R18K",
+      "name": "Snake chain (1.5mm)",
+      "color": "Gold",
+      "costPrice": 35,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0068",
+      "productCode": "NH49276844",
+      "category": "Bracelet",
+      "quality": "TS. PVD",
+      "name": "Dainty",
+      "color": "Silver",
+      "costPrice": 20,
+      "sellingPrice": 320
+    },
+    {
+      "productId": "0069",
+      "productCode": "NH49276842",
+      "category": "Bracelet",
+      "quality": "TS.PVD.R18K",
+      "name": "Dainty",
+      "color": "Gold",
+      "costPrice": 41,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0070",
+      "productCode": "NHXI1002837",
+      "category": "Necklace",
+      "quality": "WP. 304.R18K.PVD",
+      "name": "Double Heart",
+      "color": "Gold",
+      "costPrice": 80,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0071",
+      "productCode": "NH53768673",
+      "category": "Necklace",
+      "quality": "WP. 304.R18K.PVD",
+      "name": "Little Heart(small)",
+      "color": "Gold",
+      "costPrice": 64,
+      "sellingPrice": 400
+    },
+    {
+      "productId": "0072",
+      "productCode": "NH56888365",
+      "category": "USB Charm",
+      "quality": "2D Type-C",
+      "name": "Cat",
+      "color": "Mix",
+      "costPrice": 15,
+      "sellingPrice": 100
+    },
+    {
+      "productId": "0073",
+      "productCode": "NH53508679",
+      "category": "Bracelet",
+      "quality": "304.PVD",
+      "name": "Snake chain (1.5mm)",
+      "color": "Silver",
+      "costPrice": 17,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0074",
+      "productCode": "NH53508678",
+      "category": "Bracelet",
+      "quality": "304.PVD",
+      "name": "Snake chain (1.2mm)",
+      "color": "Silver",
+      "costPrice": 15,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0075",
+      "productCode": "NH53508677",
+      "category": "Bracelet",
+      "quality": "304.PVD",
+      "name": "Snake chain (0.9mm)",
+      "color": "Silver",
+      "costPrice": 15,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0076",
+      "productCode": "NH53768674",
+      "category": "Necklace",
+      "quality": "304.PVD.WP.R18K",
+      "name": "Little Heart(small)",
+      "color": "Silver",
+      "costPrice": 50,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0077",
+      "productCode": "NH51900357",
+      "category": "Ring",
+      "quality": "WP. PVD. TS. R18K",
+      "name": "3 Diamond (7)",
+      "color": "Silver",
+      "costPrice": 34,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0078",
+      "productCode": "NH56747919",
+      "category": "Bracelet",
+      "quality": "TS. PVD",
+      "name": "Star",
+      "color": "Gold",
+      "costPrice": 94,
+      "sellingPrice": 400
+    },
+    {
+      "productId": "0079",
+      "productCode": "NH51344377",
+      "category": "Earring",
+      "quality": "TS.PVD.WP",
+      "name": "Heart chain",
+      "color": "Silver",
+      "costPrice": 82,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0080",
+      "productCode": "NH51344376",
+      "category": "Earring",
+      "quality": "TS.PVD.WP.R18K",
+      "name": "Heart chain",
+      "color": "Gold",
+      "costPrice": 89,
+      "sellingPrice": 400
+    },
+    {
+      "productId": "0081",
+      "productCode": "NH51900355",
+      "category": "Ring",
+      "quality": "WP. PVD. TS",
+      "name": "3 Diamond (5)",
+      "color": "Silver",
+      "costPrice": 34,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0082",
+      "productCode": "NH51900356",
+      "category": "Ring",
+      "quality": "WP. PVD. TS",
+      "name": "3 Diamond (6)",
+      "color": "Silver",
+      "costPrice": 34,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0083",
+      "productCode": "NH51435696",
+      "category": "Earring",
+      "quality": "WP. 304.R18K.PVD",
+      "name": "Stud",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 180
+    },
+    {
+      "productId": "0084",
+      "productCode": "NH51435696",
+      "category": "Earring",
+      "quality": "WP. 304.R18K.PVD",
+      "name": "Round Hoop",
+      "color": "Gold",
+      "costPrice": 46,
+      "sellingPrice": 280
+    },
+    {
+      "productId": "0085",
+      "productCode": "NH31845661",
+      "category": "Earring",
+      "quality": "304.WP.R18K.PVD",
+      "name": "Butterfly Stud",
+      "color": "Gold",
+      "costPrice": 77,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0086",
+      "productCode": "NH56888370",
+      "category": "USB Charm",
+      "quality": "2D Apple",
+      "name": "Panda",
+      "color": "Mix",
+      "costPrice": 15,
+      "sellingPrice": 100
+    },
+    {
+      "productId": "0087",
+      "productCode": "NH31845662",
+      "category": "Earring",
+      "quality": "304.WP.PVD",
+      "name": "Butterfly Stud",
+      "color": "Silver",
+      "costPrice": 86,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0088",
+      "productCode": "NH51435697",
+      "category": "Earring",
+      "quality": "WP. 304.R18K.PVD",
+      "name": "Stud",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 180
+    },
+    {
+      "productId": "0089",
+      "productCode": "NH51435697",
+      "category": "Earring",
+      "quality": "WP. 304.R18K.PVD",
+      "name": "Round Hoop",
+      "color": "Gold",
+      "costPrice": 46,
+      "sellingPrice": 280
+    },
+    {
+      "productId": "0090",
+      "productCode": "NH53235889",
+      "category": "Necklace",
+      "quality": "TS. PVD",
+      "name": "4 Heart",
+      "color": "Silver",
+      "costPrice": 138,
+      "sellingPrice": 450
+    },
+    {
+      "productId": "0091",
+      "productCode": "NH53235888",
+      "category": "Necklace",
+      "quality": "TS. PVD",
+      "name": "4 Heart",
+      "color": "Gold",
+      "costPrice": 138,
+      "sellingPrice": 450
+    },
+    {
+      "productId": "0092",
+      "productCode": "NH53081110",
+      "category": "USB Charm",
+      "quality": "3D Apple",
+      "name": "Biscuit Meow",
+      "color": "Mixed",
+      "costPrice": 33,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0093",
+      "productCode": "NH53033553",
+      "category": "Necklace",
+      "quality": "WP. TS. R18K",
+      "name": "Snake chain (0.9mm)",
+      "color": "Gold",
+      "costPrice": 31,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0094",
+      "productCode": "NH53081100",
+      "category": "USB Charm",
+      "quality": "3D Type-C",
+      "name": "Biscuit Bunny",
+      "color": "Mixed",
+      "costPrice": 33,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0095",
+      "productCode": "NH53081101",
+      "category": "USB Charm",
+      "quality": "3D Apple",
+      "name": "Biscuit Bunny",
+      "color": "Mixed",
+      "costPrice": 33,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0096",
+      "productCode": "NH53081103",
+      "category": "USB Charm",
+      "quality": "3D Type-C",
+      "name": "Biscuit Popply",
+      "color": "Mixed",
+      "costPrice": 33,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0097",
+      "productCode": "NH53033557",
+      "category": "Necklace",
+      "quality": "WP. TS. R18K",
+      "name": "Snake chain (1.2mm)",
+      "color": "Gold",
+      "costPrice": 32,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0098",
+      "productCode": "NH53081104",
+      "category": "USB Charm",
+      "quality": "3D Apple",
+      "name": "Biscuit Popply",
+      "color": "Mixed",
+      "costPrice": 33,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0099",
+      "productCode": "NH56888137",
+      "category": "USB Charm",
+      "quality": "2D Apple",
+      "name": "Jelly Fish",
+      "color": "Mix",
+      "costPrice": 15,
+      "sellingPrice": 100
+    },
+    {
+      "productId": "0100",
+      "productCode": "NH53081106",
+      "category": "USB Charm",
+      "quality": "3D Type-C",
+      "name": "Bear toast",
+      "color": "Mixed",
+      "costPrice": 33,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0101",
+      "productCode": "NH53081107",
+      "category": "USB Charm",
+      "quality": "3D Apple",
+      "name": "Bear toast",
+      "color": "Mixed",
+      "costPrice": 33,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0102",
+      "productCode": "NH53081109",
+      "category": "USB Charm",
+      "quality": "3D Type-C",
+      "name": "Biscuit Meow",
+      "color": "Mixed",
+      "costPrice": 33,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0103",
+      "productCode": "NH53617766",
+      "category": "Bracelet",
+      "quality": "304.PVD",
+      "name": "Snake chain (2mm)",
+      "color": "Silver",
+      "costPrice": 21,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0104",
+      "productCode": "NH53617765",
+      "category": "Bracelet",
+      "quality": "304.PVD",
+      "name": "Snake chain (2mm)",
+      "color": "Gold",
+      "costPrice": 35,
+      "sellingPrice": 280
+    },
+    {
+      "productId": "0105",
+      "productCode": "NH52483413",
+      "category": "Earring",
+      "quality": "WP. R18K.304.PVD",
+      "name": "Hoop",
+      "color": "Gold",
+      "costPrice": 30,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0106",
+      "productCode": "NH53237873",
+      "category": "Ring",
+      "quality": "WP. TS. R18K. PVD",
+      "name": "Faceted (5)",
+      "color": "Gold",
+      "costPrice": 75,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0107",
+      "productCode": "NH60005277",
+      "category": "Necklace",
+      "quality": "304.PVD.TS",
+      "name": "Little Heart",
+      "color": "Gold",
+      "costPrice": 41,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0108",
+      "productCode": "NH53237874",
+      "category": "Ring",
+      "quality": "WP. TS. R18K. PVD",
+      "name": "Faceted (6)",
+      "color": "Gold",
+      "costPrice": 75,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0109",
+      "productCode": "NH48178470",
+      "category": "Necklace",
+      "quality": "WP. 304.R18K.PVD",
+      "name": "Dot Chain",
+      "color": "Gold",
+      "costPrice": 50,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0110",
+      "productCode": "NH54637157",
+      "category": "USB Charm",
+      "quality": "3D Type-C",
+      "name": "Cat Paw",
+      "color": "Mixed",
+      "costPrice": 40,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0111",
+      "productCode": "NH52483411",
+      "category": "Earring",
+      "quality": "WP. R18K.304.PVD",
+      "name": "Hoop",
+      "color": "Gold",
+      "costPrice": 30,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0112",
+      "productCode": "NH60005278",
+      "category": "Necklace",
+      "quality": "304.PVD.TS",
+      "name": "Little Heart",
+      "color": "Silver",
+      "costPrice": 41,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0113",
+      "productCode": "NH52483412",
+      "category": "Earring",
+      "quality": "WP. R18K.304.PVD",
+      "name": "Hoop",
+      "color": "Gold",
+      "costPrice": 30,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0114",
+      "productCode": "NH54637159",
+      "category": "USB Charm",
+      "quality": "3D Apple",
+      "name": "Cat Paw",
+      "color": "Mixed",
+      "costPrice": 40,
+      "sellingPrice": 150
+    },
+    {
+      "productId": "0115",
+      "productCode": "NH30441312",
+      "category": "Earring",
+      "quality": "TS. PVD",
+      "name": "Stud Button (5mm)",
+      "color": "Silver",
+      "costPrice": 7,
+      "sellingPrice": 180
+    },
+    {
+      "productId": "0116",
+      "productCode": "NH51644090",
+      "category": "Earring",
+      "quality": "TS.PVD",
+      "name": "Rhombus",
+      "color": "Silver",
+      "costPrice": 96,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0117",
+      "productCode": "NH53237875",
+      "category": "Ring",
+      "quality": "WP. TS. R18K. PVD",
+      "name": "Faceted (7)",
+      "color": "Gold",
+      "costPrice": 75,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0118",
+      "productCode": "NH36825966",
+      "category": "Earring",
+      "quality": "WP.R18K.304.PVD",
+      "name": "Stud Button (4mm)",
+      "color": "Gold",
+      "costPrice": 31,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0119",
+      "productCode": "NH53237876",
+      "category": "Ring",
+      "quality": "WP. TS. R18K. PVD",
+      "name": "Faceted (8)",
+      "color": "Gold",
+      "costPrice": 75,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0120",
+      "productCode": "NH36825965",
+      "category": "Earring",
+      "quality": "WP.R18K.304.PVD",
+      "name": "Stud Button (3mm)",
+      "color": "Gold",
+      "costPrice": 31,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0121",
+      "productCode": "NH30441311",
+      "category": "Earring",
+      "quality": "TS.PVD",
+      "name": "Stud Button (4mm)",
+      "color": "Silver",
+      "costPrice": 7,
+      "sellingPrice": 180
+    },
+    {
+      "productId": "0122",
+      "productCode": "NH61576800",
+      "category": "Bracelet",
+      "quality": "AA.TS",
+      "name": "Twist Rope (2.4mm)",
+      "color": "Silver",
+      "costPrice": 27,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0123",
+      "productCode": "NH56888144",
+      "category": "USB Charm",
+      "quality": "2D Apple",
+      "name": "Bunny",
+      "color": "Mix",
+      "costPrice": 15,
+      "sellingPrice": 100
+    },
+    {
+      "productId": "0124",
+      "productCode": "NH53508656",
+      "category": "Bracelet",
+      "quality": "304.PVD",
+      "name": "Snake chain (1.5mm)",
+      "color": "Gold",
+      "costPrice": 26,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0125",
+      "productCode": "NH53508655",
+      "category": "Bracelet",
+      "quality": "304.PVD",
+      "name": "Snake chain (1.2mm)",
+      "color": "Gold",
+      "costPrice": 23,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0126",
+      "productCode": "NH53937250",
+      "category": "Earring",
+      "quality": "304.PVD",
+      "name": "Long Chain Circle",
+      "color": "Gold",
+      "costPrice": 53,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0127",
+      "productCode": "NH53937251",
+      "category": "Earring",
+      "quality": "304.PVD",
+      "name": "Long Chain Star",
+      "color": "Gold",
+      "costPrice": 53,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0128",
+      "productCode": "NH53071720",
+      "category": "Bracelet",
+      "quality": "WP. TS",
+      "name": "Snake Chain",
+      "color": "Silver",
+      "costPrice": 41,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0129",
+      "productCode": "NH52483422",
+      "category": "Earring",
+      "quality": "WP. R18K.304.PVD",
+      "name": "Hoop",
+      "color": "Gold",
+      "costPrice": 43,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0130",
+      "productCode": "NH52483423",
+      "category": "Earring",
+      "quality": "WP. R18K.304.PVD",
+      "name": "Hoop",
+      "color": "Gold",
+      "costPrice": 30,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0131",
+      "productCode": "NH53937253",
+      "category": "Earring",
+      "quality": "304.PVD",
+      "name": "Long Chain Square Star",
+      "color": "Gold",
+      "costPrice": 53,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0132",
+      "productCode": "NH51696640",
+      "category": "Earring",
+      "quality": "AA.WP",
+      "name": "Half Cut Hoop (23mm)",
+      "color": "Silver",
+      "costPrice": 60,
+      "sellingPrice": 330
+    },
+    {
+      "productId": "0133",
+      "productCode": "NH43380219",
+      "category": "Earring",
+      "quality": "WP.304",
+      "name": "C shape Hoop",
+      "color": "Silver",
+      "costPrice": 88,
+      "sellingPrice": 320
+    },
+    {
+      "productId": "0134",
+      "productCode": "NH44067330",
+      "category": "Earring",
+      "quality": "WP.304.R18K",
+      "name": "C shape Hoop (12mm)",
+      "color": "Gold",
+      "costPrice": 110,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0135",
+      "productCode": "NH51696642",
+      "category": "Earring",
+      "quality": "AA.WP.R18K",
+      "name": "Half Cut Hoop (20mm)",
+      "color": "Gold",
+      "costPrice": 60,
+      "sellingPrice": 330
+    },
+    {
+      "productId": "0136",
+      "productCode": "NH53071721",
+      "category": "Bracelet",
+      "quality": "WP.TS.R18K",
+      "name": "Snake Chain",
+      "color": "Gold",
+      "costPrice": 52,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0137",
+      "productCode": "NH51696641",
+      "category": "Earring",
+      "quality": "AA.WP.R18K",
+      "name": "Half Cut Hoop (18mm)",
+      "color": "Gold",
+      "costPrice": 60,
+      "sellingPrice": 330
+    },
+    {
+      "productId": "0138",
+      "productCode": "NH48178465",
+      "category": "Necklace",
+      "quality": "WP.304.R18K.PVD",
+      "name": "Snake Chain",
+      "color": "Gold",
+      "costPrice": 68,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0139",
+      "productCode": "NH51696643",
+      "category": "Earring",
+      "quality": "AA.WP.R18K",
+      "name": "Half Cut Hoop (23mm)",
+      "color": "Gold",
+      "costPrice": 60,
+      "sellingPrice": 330
+    },
+    {
+      "productId": "0140",
+      "productCode": "NH53033575",
+      "category": "Necklace",
+      "quality": "WP.TS",
+      "name": "Round Snake Chain (1.2mm)",
+      "color": "Silver",
+      "costPrice": 18,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0141",
+      "productCode": "NH53033579",
+      "category": "Necklace",
+      "quality": "WP.TS",
+      "name": "Round Snake Chain (1.5mm)",
+      "color": "Silver",
+      "costPrice": 18,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0142",
+      "productCode": "NH52483419",
+      "category": "Earring",
+      "quality": "WP. R18K.304.PVD",
+      "name": "Hoop",
+      "color": "Silver",
+      "costPrice": 30,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0143",
+      "productCode": "NH52483419",
+      "category": "Earring",
+      "quality": "WP. R18K.304.PVD",
+      "name": "Stud",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 180
+    },
+    {
+      "productId": "0144",
+      "productCode": "NH51900349",
+      "category": "Ring",
+      "quality": "WP. PVD. TS. R18K",
+      "name": "3 Diamond (5)",
+      "color": "Gold",
+      "costPrice": 43,
+      "sellingPrice": 370
+    },
+    {
+      "productId": "0145",
+      "productCode": "NH51644089",
+      "category": "Earring",
+      "quality": "TS.18K.PVD",
+      "name": "Rhombus",
+      "color": "Gold",
+      "costPrice": 114,
+      "sellingPrice": 400
+    },
+    {
+      "productId": "0146",
+      "productCode": "NH53033571",
+      "category": "Necklace",
+      "quality": "WP.TS",
+      "name": "Snake Chain (0.9)",
+      "color": "Silver",
+      "costPrice": 18,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0147",
+      "productCode": "NH54278054",
+      "category": "Earring",
+      "quality": "AA.304.R18K.PVD",
+      "name": "Rectangle",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 370
+    },
+    {
+      "productId": "0148",
+      "productCode": "NH37712033",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Cat",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0149",
+      "productCode": "NH50708298",
+      "category": "Ring",
+      "quality": "PVD.R18K.WP",
+      "name": "Tulip",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 400
+    },
+    {
+      "productId": "0150",
+      "productCode": "NH44337552",
+      "category": "Bangle",
+      "quality": "PVD.WP.304",
+      "name": "Tree Root",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0151",
+      "productCode": "NH37712193",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Reaper",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0152",
+      "productCode": "NH44337555",
+      "category": "Bangle",
+      "quality": "PVD.WP.304",
+      "name": "Flower",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0153",
+      "productCode": "NH57952142",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Donut",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0154",
+      "productCode": "NH38408838",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Cherry",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0155",
+      "productCode": "NH52283414",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Koala",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0156",
+      "productCode": "NH55097092",
+      "category": "Eraser",
+      "quality": "Rubber",
+      "name": "Bunny",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 50
+    },
+    {
+      "productId": "0157",
+      "productCode": "NH58586737",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Shit",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0158",
+      "productCode": "NH52594847",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Pineapple",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0159",
+      "productCode": "NH37712126",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Hat",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0160",
+      "productCode": "NH49728853",
+      "category": "Bangle",
+      "quality": "PVD.WP.304",
+      "name": "Leave",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 300
+    },
+    {
+      "productId": "0161",
+      "productCode": "NH57952130",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "UFO",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0162",
+      "productCode": "NH58968737",
+      "category": "Necklace",
+      "quality": "WP.TS",
+      "name": "Diamond Bud",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0163",
+      "productCode": "NH52283407",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Penguin",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0164",
+      "productCode": "NH58585632",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Full Monkey Hug",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0165",
+      "productCode": "NH39885349",
+      "category": "Tissue",
+      "quality": "Cotton",
+      "name": "Compressed",
+      "color": "White",
+      "costPrice": 1,
+      "sellingPrice": 10
+    },
+    {
+      "productId": "0166",
+      "productCode": "NH52594838",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Strawberry",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0167",
+      "productCode": "NH57952128",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Rocket",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0168",
+      "productCode": "NH52594839",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Water Mello",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0169",
+      "productCode": "NH58585630",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Half Monkey Hug",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0170",
+      "productCode": "NH36436157",
+      "category": "Earring",
+      "quality": "304.PVD.R18K",
+      "name": "Knot",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0171",
+      "productCode": "NH51638847",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Tulip",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0172",
+      "productCode": "NH37712137",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Butterfly",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0173",
+      "productCode": "NH53906697",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Thug",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0174",
+      "productCode": "NH40107543",
+      "category": "Bracelet",
+      "quality": "304.R18K.PVD",
+      "name": "Snake Chain",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 300
+    },
+    {
+      "productId": "0175",
+      "productCode": "NH58585629|",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Monkey sitting",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0176",
+      "productCode": "NH52594843",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Water Mello + Stick",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0177",
+      "productCode": "NH52594841",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Butter Fruit",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0178",
+      "productCode": "NH37712186",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Reaper Small",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0179",
+      "productCode": "NH57952118",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Rocket + Astro",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0180",
+      "productCode": "NH57952117",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Astro Flying",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0181",
+      "productCode": "NH46551902",
+      "category": "Necklace",
+      "quality": "304.AA.PVD",
+      "name": "Lucky Heart",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 370
+    },
+    {
+      "productId": "0182",
+      "productCode": "NH57952116",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Astro + Moon",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0183",
+      "productCode": "NH46551903",
+      "category": "Necklace",
+      "quality": "304.AA.PVD",
+      "name": "Lucky Heart",
+      "color": "Silver",
+      "costPrice": 1,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0184",
+      "productCode": "NH38408833",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Butter Fruit Big",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0185",
+      "productCode": "NH38408832",
+      "category": "Crocs Charm",
+      "quality": "Rubber + Plastic",
+      "name": "Strawberry",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 40
+    },
+    {
+      "productId": "0186",
+      "productCode": "NH57177439",
+      "category": "Towel",
+      "quality": "Coral Fleece",
+      "name": "Panda",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0187",
+      "productCode": "NH53268434",
+      "category": "Eraser",
+      "quality": "Rubber",
+      "name": "Bear",
+      "color": "Yellow",
+      "costPrice": 1,
+      "sellingPrice": 120
+    },
+    {
+      "productId": "0188",
+      "productCode": "NH53268433",
+      "category": "Eraser",
+      "quality": "Rubber",
+      "name": "Dinosaur",
+      "color": "Yellow",
+      "costPrice": 1,
+      "sellingPrice": 120
+    },
+    {
+      "productId": "0189",
+      "productCode": "NH53268436",
+      "category": "Eraser",
+      "quality": "Rubber",
+      "name": "Panda",
+      "color": "Yellow",
+      "costPrice": 1,
+      "sellingPrice": 120
+    },
+    {
+      "productId": "0190",
+      "productCode": "NH53268435",
+      "category": "Eraser",
+      "quality": "Rubber",
+      "name": "Capybara",
+      "color": "Yellow",
+      "costPrice": 1,
+      "sellingPrice": 100
+    },
+    {
+      "productId": "0191",
+      "productCode": "NH56788994",
+      "category": "Ring",
+      "quality": "PVD.TS.RS",
+      "name": "V Ring (9)",
+      "color": "Gold",
+      "costPrice": 80,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0192",
+      "productCode": "NH54815756",
+      "category": "Bangle",
+      "quality": "Resin",
+      "name": "Curve",
+      "color": "Gold",
+      "costPrice": 39,
+      "sellingPrice": 180
+    },
+    {
+      "productId": "0193",
+      "productCode": "NH4586198",
+      "category": "Ring",
+      "quality": "PVD.WP.TS.",
+      "name": "Simple round (11)",
+      "color": "Silver",
+      "costPrice": 18,
+      "sellingPrice": 349
+    },
+    {
+      "productId": "0194",
+      "productCode": "NH54815752",
+      "category": "Bangle",
+      "quality": "Resin",
+      "name": "Elastic",
+      "color": "Green",
+      "costPrice": 57,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0195",
+      "productCode": "NH56788991",
+      "category": "Ring",
+      "quality": "PVD.TS.RS",
+      "name": "V Ring (6)",
+      "color": "Gold",
+      "costPrice": 80,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0196",
+      "productCode": "NH4586205",
+      "category": "Ring",
+      "quality": "PVD.WP.TS",
+      "name": "Simple round (4)",
+      "color": "Silver",
+      "costPrice": 18,
+      "sellingPrice": 349
+    },
+    {
+      "productId": "0197",
+      "productCode": "NH32982458",
+      "category": "Earring",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Butterfly",
+      "color": "Rose Gold",
+      "costPrice": 32,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0198",
+      "productCode": "NH32982462",
+      "category": "Earring",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Butterfly Hollow",
+      "color": "Gold",
+      "costPrice": 32,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0199",
+      "productCode": "NH32982463",
+      "category": "Earring",
+      "quality": "PVD.WP.TS.",
+      "name": "Butterfly Hollow",
+      "color": "Silver",
+      "costPrice": 32,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0200",
+      "productCode": "NH60006061",
+      "category": "Necklace",
+      "quality": "PVD.TS.ZC",
+      "name": "Square Diamond",
+      "color": "Gold + Green",
+      "costPrice": 39,
+      "sellingPrice": 299
+    },
+    {
+      "productId": "0201",
+      "productCode": "NH33118734",
+      "category": "Earring",
+      "quality": "PVD.WP.TS.",
+      "name": "Cross",
+      "color": "Silver",
+      "costPrice": 27,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0202",
+      "productCode": "NH60006062",
+      "category": "Necklace",
+      "quality": "PVD.TS.ZC",
+      "name": "Square Diamond",
+      "color": "Gold + Yellow",
+      "costPrice": 39,
+      "sellingPrice": 299
+    },
+    {
+      "productId": "0203",
+      "productCode": "NH33118733",
+      "category": "Earring",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Cross",
+      "color": "Gold",
+      "costPrice": 27,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0204",
+      "productCode": "NH61347600",
+      "category": "Phone Chain",
+      "quality": "AL,Poli",
+      "name": "Thread Chain",
+      "color": "Green",
+      "costPrice": 32,
+      "sellingPrice": 199
+    },
+    {
+      "productId": "0205",
+      "productCode": "NH32982464",
+      "category": "Earring",
+      "quality": "PVD.WP.TS",
+      "name": "Butterfly Hollow",
+      "color": "Rose Gold",
+      "costPrice": 32,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0206",
+      "productCode": "NH55868862",
+      "category": "Necklace",
+      "quality": "PVD.TS",
+      "name": "Water Droplet",
+      "color": "Gold",
+      "costPrice": 72,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0207",
+      "productCode": "NH50841289",
+      "category": "Ring",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "3 Dot 1",
+      "color": "Gold",
+      "costPrice": 81,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0208",
+      "productCode": "NH61294897",
+      "category": "Necklace",
+      "quality": "PVD.304SS.R18K",
+      "name": "Maple Leaf",
+      "color": "Gold",
+      "costPrice": 83,
+      "sellingPrice": 430
+    },
+    {
+      "productId": "0209",
+      "productCode": "NH60006057",
+      "category": "Necklace",
+      "quality": "PVD.TS.ZC",
+      "name": "Square Diamond",
+      "color": "Gold + Pink",
+      "costPrice": 39,
+      "sellingPrice": 299
+    },
+    {
+      "productId": "0210",
+      "productCode": "NH61347593",
+      "category": "Phone Chain",
+      "quality": "AL,Poli",
+      "name": "Thread Chain",
+      "color": "Gray",
+      "costPrice": 32,
+      "sellingPrice": 199
+    },
+    {
+      "productId": "0211",
+      "productCode": "NH53238038",
+      "category": "Necklace",
+      "quality": "PVD.TS",
+      "name": "Pearl Bud",
+      "color": "Gold",
+      "costPrice": 53,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0212",
+      "productCode": "NH60006058",
+      "category": "Necklace",
+      "quality": "PVD.TS.ZC",
+      "name": "Square Diamond",
+      "color": "Gold + Blue",
+      "costPrice": 39,
+      "sellingPrice": 299
+    },
+    {
+      "productId": "0213",
+      "productCode": "NH61347594",
+      "category": "Phone Chain",
+      "quality": "AL,Poli",
+      "name": "Thread Chain",
+      "color": "Black",
+      "costPrice": 32,
+      "sellingPrice": 199
+    },
+    {
+      "productId": "0214",
+      "productCode": "NH60006059",
+      "category": "Necklace",
+      "quality": "PVD.TS.ZC",
+      "name": "Square Diamond",
+      "color": "Gold + Red",
+      "costPrice": 39,
+      "sellingPrice": 299
+    },
+    {
+      "productId": "0215",
+      "productCode": "NH61294896",
+      "category": "Necklace",
+      "quality": "PVD.304SS",
+      "name": "Maple Leaf",
+      "color": "Silver",
+      "costPrice": 83,
+      "sellingPrice": 430
+    },
+    {
+      "productId": "0216",
+      "productCode": "NH49748562",
+      "category": "Ring",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "Flower Butterfly",
+      "color": "Gold",
+      "costPrice": 78,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0217",
+      "productCode": "NH61347590",
+      "category": "Phone Chain",
+      "quality": "AL,Poli",
+      "name": "Thread Chain",
+      "color": "Sapphire Blue",
+      "costPrice": 32,
+      "sellingPrice": 199
+    },
+    {
+      "productId": "0218",
+      "productCode": "NH32982605",
+      "category": "Earring",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Tree Root",
+      "color": "Rose Gold",
+      "costPrice": 32,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0219",
+      "productCode": "NH4586178",
+      "category": "Ring",
+      "quality": "PVD.WP.TS",
+      "name": "Simple round (5)",
+      "color": "Silver",
+      "costPrice": 24,
+      "sellingPrice": 349
+    },
+    {
+      "productId": "0220",
+      "productCode": "NH45628165",
+      "category": "Earring",
+      "quality": "ZC.925SV",
+      "name": "Flower Long Chain",
+      "color": "Silver",
+      "costPrice": 85,
+      "sellingPrice": 500
+    },
+    {
+      "productId": "0221",
+      "productCode": "NH50841279",
+      "category": "Ring",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "Bowtie",
+      "color": "Gold",
+      "costPrice": 62,
+      "sellingPrice": 370
+    },
+    {
+      "productId": "0222",
+      "productCode": "NH54244291",
+      "category": "Necklace",
+      "quality": "201SS,PVD",
+      "name": "Diamond Bud",
+      "color": "Silver",
+      "costPrice": 35,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0223",
+      "productCode": "NH32982458",
+      "category": "Earring",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Butterfly",
+      "color": "Gold",
+      "costPrice": 32,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0224",
+      "productCode": "NH60005163",
+      "category": "Necklace",
+      "quality": "PVD.TS",
+      "name": "Simple Star",
+      "color": "Gold",
+      "costPrice": 54,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0225",
+      "productCode": "NH52161981",
+      "category": "Earring",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "Butterfly + Pearl",
+      "color": "Gold",
+      "costPrice": 140,
+      "sellingPrice": 450
+    },
+    {
+      "productId": "0226",
+      "productCode": "NH61844790",
+      "category": "Ring",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "Butterfly + Flower",
+      "color": "Gold",
+      "costPrice": 50,
+      "sellingPrice": 370
+    },
+    {
+      "productId": "0227",
+      "productCode": "NH60006056",
+      "category": "Necklace",
+      "quality": "PVD.TS.ZC",
+      "name": "Square Diamond",
+      "color": "Transparant",
+      "costPrice": 39,
+      "sellingPrice": 299
+    },
+    {
+      "productId": "0228",
+      "productCode": "NH61347596",
+      "category": "Phone Chain",
+      "quality": "AL,Poli",
+      "name": "Thread Chain",
+      "color": "Rose Red",
+      "costPrice": 32,
+      "sellingPrice": 199
+    },
+    {
+      "productId": "0229",
+      "productCode": "NH61844788",
+      "category": "Ring",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "Fish tail + 2 dot",
+      "color": "Gold",
+      "costPrice": 72,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0230",
+      "productCode": "NH4586183",
+      "category": "Ring",
+      "quality": "PVD.WP.TS",
+      "name": "Simple round (10)",
+      "color": "Rose Gold",
+      "costPrice": 24,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0231",
+      "productCode": "NH61844785",
+      "category": "Ring",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "Little Butterfly",
+      "color": "Gold",
+      "costPrice": 38,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0232",
+      "productCode": "NH61501911",
+      "category": "Bangle",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Bamboo",
+      "color": "Gold",
+      "costPrice": 134,
+      "sellingPrice": 480
+    },
+    {
+      "productId": "0233",
+      "productCode": "NH61124292",
+      "category": "Bangle",
+      "quality": "PVD.TS",
+      "name": "Daisy",
+      "color": "Gold",
+      "costPrice": 134,
+      "sellingPrice": 450
+    },
+    {
+      "productId": "0234",
+      "productCode": "NH56267568",
+      "category": "Phone Chain",
+      "quality": "Braided",
+      "name": "Simple String",
+      "color": "Green",
+      "costPrice": 65,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0235",
+      "productCode": "NH60016443",
+      "category": "Necklace",
+      "quality": "PVD.TS",
+      "name": "Dainty Water Droplets",
+      "color": "Gold",
+      "costPrice": 129,
+      "sellingPrice": 430
+    },
+    {
+      "productId": "0236",
+      "productCode": "NH37194664",
+      "category": "Ring",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "Hearts",
+      "color": "Gold",
+      "costPrice": 30,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0237",
+      "productCode": "NH56267567",
+      "category": "Phone Chain",
+      "quality": "Braided",
+      "name": "Simple String",
+      "color": "Pink",
+      "costPrice": 65,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0238",
+      "productCode": "NH59059239",
+      "category": "Ring",
+      "quality": "PVD.TS",
+      "name": "Diamond Row Ring (10)",
+      "color": "Gold",
+      "costPrice": 62,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0239",
+      "productCode": "NH56267566",
+      "category": "Phone Chain",
+      "quality": "Braided",
+      "name": "Simple String",
+      "color": "Blue",
+      "costPrice": 65,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0240",
+      "productCode": "NH59059238",
+      "category": "Ring",
+      "quality": "PVD.TS",
+      "name": "Diamond Row Ring (9)",
+      "color": "Gold",
+      "costPrice": 62,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0241",
+      "productCode": "NH56267565",
+      "category": "Phone Chain",
+      "quality": "Braided",
+      "name": "Simple String",
+      "color": "Purple",
+      "costPrice": 65,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0242",
+      "productCode": "NH59059237",
+      "category": "Ring",
+      "quality": "PVD.TS",
+      "name": "Diamond Row Ring (8)",
+      "color": "Gold",
+      "costPrice": 62,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0243",
+      "productCode": "NH47206222",
+      "category": "Necklace",
+      "quality": "PVD.TS",
+      "name": "Bowknot",
+      "color": "Gold",
+      "costPrice": 105,
+      "sellingPrice": 450
+    },
+    {
+      "productId": "0244",
+      "productCode": "NH37194708",
+      "category": "Ring",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "Very Simple",
+      "color": "Gold",
+      "costPrice": 39,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0245",
+      "productCode": "NH61347588",
+      "category": "Phone Chain",
+      "quality": "Alloy, Polyester",
+      "name": "Back tie",
+      "color": "Purple",
+      "costPrice": 32,
+      "sellingPrice": 199
+    },
+    {
+      "productId": "0246",
+      "productCode": "NH47206223",
+      "category": "Necklace",
+      "quality": "PVD.TS",
+      "name": "Bowknot",
+      "color": "Silver",
+      "costPrice": 105,
+      "sellingPrice": 420
+    },
+    {
+      "productId": "0247",
+      "productCode": "NH61347589",
+      "category": "Phone Chain",
+      "quality": "Alloy, Polyester",
+      "name": "Back tie",
+      "color": "Pink",
+      "costPrice": 32,
+      "sellingPrice": 199
+    },
+    {
+      "productId": "0248",
+      "productCode": "NH32982603",
+      "category": "Earring",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Tree Root",
+      "color": "Gold",
+      "costPrice": 32,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0249",
+      "productCode": "NH61347586",
+      "category": "Phone Chain",
+      "quality": "Alloy, Polyester",
+      "name": "Back tie",
+      "color": "Dark Green",
+      "costPrice": 32,
+      "sellingPrice": 199
+    },
+    {
+      "productId": "0250",
+      "productCode": "NH61347587",
+      "category": "Phone Chain",
+      "quality": "Alloy, Polyester",
+      "name": "Back tie",
+      "color": "White",
+      "costPrice": 32,
+      "sellingPrice": 199
+    },
+    {
+      "productId": "0251",
+      "productCode": "NH55210548",
+      "category": "Bangle",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Clover + Butterfly + 2 Dot",
+      "color": "Gold",
+      "costPrice": 166,
+      "sellingPrice": 480
+    },
+    {
+      "productId": "0252",
+      "productCode": "NH4586194",
+      "category": "Ring",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Simple round (11)",
+      "color": "Gold",
+      "costPrice": 24,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0253",
+      "productCode": "NH4586193",
+      "category": "Ring",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Simple round (10)",
+      "color": "Gold",
+      "costPrice": 24,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0254",
+      "productCode": "NH60537293",
+      "category": "Bangle",
+      "quality": "PVD.TS.R18K",
+      "name": "2 Flower",
+      "color": "Pink",
+      "costPrice": 124,
+      "sellingPrice": 450
+    },
+    {
+      "productId": "0255",
+      "productCode": "NH4586195",
+      "category": "Ring",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Simple round (4)",
+      "color": "Gold",
+      "costPrice": 24,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0256",
+      "productCode": "NH54815749",
+      "category": "Bangle",
+      "quality": "Resin",
+      "name": "Elastic",
+      "color": "White",
+      "costPrice": 57,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0257",
+      "productCode": "NH4586198",
+      "category": "Ring",
+      "quality": "PVD.WP.TS",
+      "name": "Simple round (5)",
+      "color": "Rose Gold",
+      "costPrice": 24,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0258",
+      "productCode": "NH52274636",
+      "category": "Ring",
+      "quality": "PVD.TS",
+      "name": "Round band (9)",
+      "color": "Silver",
+      "costPrice": 6,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0259",
+      "productCode": "NH52274635",
+      "category": "Ring",
+      "quality": "PVD.TS",
+      "name": "Round band (6)",
+      "color": "Silver",
+      "costPrice": 6,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0260",
+      "productCode": "NH53991293",
+      "category": "Earring",
+      "quality": "PVD.304SS",
+      "name": "Hoop + Chain",
+      "color": "Gold",
+      "costPrice": 101,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0261",
+      "productCode": "NH60537296",
+      "category": "Bangle",
+      "quality": "PVD.TS.R18K",
+      "name": "Chain Ring",
+      "color": "Gold",
+      "costPrice": 124,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0262",
+      "productCode": "NH48434040",
+      "category": "Earring",
+      "quality": "AA.PVD.304SS",
+      "name": "Stud + Diamond",
+      "color": "Silver",
+      "costPrice": 50,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0263",
+      "productCode": "NH60537295",
+      "category": "Bangle",
+      "quality": "PVD.TS.R18K",
+      "name": "2 Flower",
+      "color": "Red",
+      "costPrice": 124,
+      "sellingPrice": 450
+    },
+    {
+      "productId": "0264",
+      "productCode": "NH54534443",
+      "category": "Necklace",
+      "quality": "PVD.TS",
+      "name": "Leaf Chain",
+      "color": "Gold",
+      "costPrice": 101,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0265",
+      "productCode": "NH59059236",
+      "category": "Ring",
+      "quality": "PVD.TS",
+      "name": "Diamond Row Ring (7)",
+      "color": "Gold",
+      "costPrice": 62,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0266",
+      "productCode": "NH32982471",
+      "category": "Earring",
+      "quality": "PVD.WP.TS",
+      "name": "Half butterfly",
+      "color": "Silver",
+      "costPrice": 27,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0267",
+      "productCode": "NH59059235",
+      "category": "Ring",
+      "quality": "PVD.TS",
+      "name": "Diamond Row Ring (6)",
+      "color": "Gold",
+      "costPrice": 62,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0268",
+      "productCode": "NH59059234",
+      "category": "Ring",
+      "quality": "PVD.TS",
+      "name": "Diamond Row Ring (5)",
+      "color": "Gold",
+      "costPrice": 62,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0269",
+      "productCode": "NH53978767",
+      "category": "Ring",
+      "quality": "PVD.WP.304SS",
+      "name": "Open Vine",
+      "color": "Silver",
+      "costPrice": 97,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0270",
+      "productCode": "NH32982470",
+      "category": "Earring",
+      "quality": "PVD.WP.TS.R18K",
+      "name": "Half butterfly",
+      "color": "Gold",
+      "costPrice": 31,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0271",
+      "productCode": "NH61844770",
+      "category": "Ring",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "Bowtie + 3 dot",
+      "color": "Gold",
+      "costPrice": 101,
+      "sellingPrice": 430
+    },
+    {
+      "productId": "0272",
+      "productCode": "NH49452631",
+      "category": "Earring",
+      "quality": "AA.PVD.304SS",
+      "name": "Stud + Diamond",
+      "color": "Silver + Blue",
+      "costPrice": 50,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0273",
+      "productCode": "NH50841272",
+      "category": "Ring",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "Diamond + Pearl",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0274",
+      "productCode": "NH53901914",
+      "category": "Hair Accessories",
+      "quality": "Silk",
+      "name": "Cloud Hairclip",
+      "color": "White",
+      "costPrice": 1,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0275",
+      "productCode": "NH63858886",
+      "category": "Earing",
+      "quality": "PVD.WP.TS",
+      "name": "Floral Stud",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 0
+    },
+    {
+      "productId": "0276",
+      "productCode": "NH63804012",
+      "category": "Bracelet",
+      "quality": "UV.18K.TS",
+      "name": "SnowFlake",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0277",
+      "productCode": "NH55804225",
+      "category": "Earring",
+      "quality": "TS.RS",
+      "name": "Stud Heart Diamond Row",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0278",
+      "productCode": "NH55109073",
+      "category": "Bangle",
+      "quality": "TS.RS",
+      "name": "2 Flower",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 499
+    },
+    {
+      "productId": "0279",
+      "productCode": "NH56776517",
+      "category": "Earring",
+      "quality": "TS.AA",
+      "name": "Stud Flower",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0280",
+      "productCode": "NH56776508",
+      "category": "Earring",
+      "quality": "TS.AA",
+      "name": "Bunny",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0281",
+      "productCode": "NH63013756",
+      "category": "Bracelet",
+      "quality": "304SS",
+      "name": "Mix Pearl",
+      "color": "Mix",
+      "costPrice": 1,
+      "sellingPrice": 230
+    },
+    {
+      "productId": "0282",
+      "productCode": "NH38533278",
+      "category": "Necklace",
+      "quality": "PVD.WP.304SS",
+      "name": "Sanke Dot Chain",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 350
+    },
+    {
+      "productId": "0283",
+      "productCode": "NH55109070",
+      "category": "Bangle",
+      "quality": "TS.RS.MP",
+      "name": "3 Dot Diamond + Pearl",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0284",
+      "productCode": "NH34161320",
+      "category": "Necklace",
+      "quality": "PVD.WP.304SS.R18K",
+      "name": "U shape Pendant",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 450
+    },
+    {
+      "productId": "0285",
+      "productCode": "NH53183607",
+      "category": "Phone Chain",
+      "quality": "Polly",
+      "name": "Knob Flower Type",
+      "color": "Pink",
+      "costPrice": 1,
+      "sellingPrice": 499
+    },
+    {
+      "productId": "0286",
+      "productCode": "NH38373518",
+      "category": "Earring",
+      "quality": "PVD.WP.304SS.R18K.AA",
+      "name": "Stud Diamond (4mm)",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0287",
+      "productCode": "NH56776523",
+      "category": "Earring",
+      "quality": "AA.TS",
+      "name": "Bow Stud",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0288",
+      "productCode": "NH38373517",
+      "category": "Earring",
+      "quality": "PVD.WP.304SS.R18K.AA",
+      "name": "Stud Diamond (3mm)",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0289",
+      "productCode": "NH55181798",
+      "category": "Bracelet",
+      "quality": "PVD.304SS.R18K",
+      "name": "Diamond Flower",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 480
+    },
+    {
+      "productId": "0290",
+      "productCode": "NH56776515",
+      "category": "Earring",
+      "quality": "AA.TS",
+      "name": "Simple Rose",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0291",
+      "productCode": "NH34611186",
+      "category": "Earring",
+      "quality": "WP.TS.R18K",
+      "name": "3 Dot Diamond Hoop",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 199
+    },
+    {
+      "productId": "0292",
+      "productCode": "NH35887714",
+      "category": "Bracelet",
+      "quality": "IP",
+      "name": "Bubble",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 250
+    },
+    {
+      "productId": "0293",
+      "productCode": "NH63956629",
+      "category": "Earring",
+      "quality": "PVD.R18K.TS",
+      "name": "Heart + Bowtie",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 399
+    },
+    {
+      "productId": "0294",
+      "productCode": "NH63956629",
+      "category": "Necklace",
+      "quality": "PVD.R18K.TS",
+      "name": "Heart Diamond",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 380
+    },
+    {
+      "productId": "0295",
+      "productCode": "NH63956629",
+      "category": "Bangle",
+      "quality": "PVD.R18K.TS",
+      "name": "2 Heart Diamond",
+      "color": "Gold",
+      "costPrice": 1,
+      "sellingPrice": 450
+    }
+  ],
+  "dataQualityNotes": [
+    "Product ID 0275 (Floral Stud) has blank Selling Price in source; temporary value set to 0."
+  ]
+}
